@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مراجعة فيزياء 2</title>
+<meta name="claude:search" content="صفحة مراجعة تفاعلية على أسئلة فيزياء 2 للصف الثاني الثانوي في مدرسة الجش الثانوية. يختار الطالب فصله واسمه وعدد الأسئلة، ويتصفح القوانين قبل الدخول، ثم يجيب عن أسئلة مصورة مع تلميحات، ويحصل على شهادة بنسب إنجازه ويراجع الحلول. تشبه بنك أسئلة أو منصة اختبار قصير.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--deep:#6e1c3a;--sand:#12a594;--sand2:light-dark(#e2f6f3,#123a36);--bg:light-dark(#fbf7f8,#160d11);--card:light-dark(#ffffff,#22141a);--ink:light-dark(#24121a,#f4e9ee);--mute:light-dark(#6f5a63,#c2aab4);--line:light-dark(#eddfe4,#3d2630);--ok:light-dark(#11795a,#5fd3a6);--bad:light-dark(#b3261e,#ff8a80);--chip:light-dark(#f6ecf0,#2e1b23);--fig:light-dark(#fffdfd,#1b1015)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Readex Pro","Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+button,input,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.5;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--sand);outline-offset:2px}
+.m{direction:ltr;unicode-bidi:isolate;font-family:"Segoe UI",Arial,sans-serif;white-space:nowrap}
+.hide{display:none!important}
+.btn{min-height:46px;padding:10px 22px;border-radius:12px;border:0;background:var(--sand);color:#fff;font-weight:700;box-shadow:0 8px 18px -8px #12a594}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.btn.soft{background:var(--chip);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#login{min-height:100vh;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);background:var(--bg)}
+.side{position:relative;overflow:hidden;color:#fff;background:#6e1c3a;padding:34px max(18px,4vw);display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.side::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 15%,#ffffff1f 0 2px,transparent 3px) 0 0/28px 28px;opacity:.9}
+.side>*{position:relative}
+.org{font-size:15px;font-weight:500;opacity:.9;line-height:1.7}
+.org b{display:block;font-size:20px;font-weight:600;opacity:1}
+.side h1{font-size:clamp(44px,6.5vw,76px);line-height:1;margin:0 0 14px;font-weight:700}
+.side h1 span{display:block;color:#7fe3d6}
+.teach{font-size:18px;margin:0;opacity:.95}
+.teach small{display:block;font-size:14px;opacity:.75}
+.art{width:100%;max-height:300px}
+.art .sw{transform-origin:200px 20px;animation:sw 3.2s ease-in-out infinite alternate}
+@keyframes sw{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
+.art .orb{transform-origin:200px 150px;animation:spin 12s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stats{display:flex;gap:10px;flex-wrap:wrap}
+.stats div{background:#ffffff18;border:1px solid #ffffff30;border-radius:14px;padding:8px 14px}
+.stats b{font-size:22px;margin-inline-end:6px}.stats small{font-size:14px;opacity:.85}
+.main{padding:clamp(20px,4vw,56px) max(16px,4vw);display:flex;align-items:center}
+.form{width:100%;max-width:640px;margin:0 auto;display:grid;gap:22px}
+.form h2{margin:0;font-size:28px;font-weight:600}
+.form h2 small{display:block;font-size:16px;font-weight:400;color:var(--mute);margin-top:4px}
+.step h3{display:flex;align-items:center;gap:10px;font-size:16px;font-weight:600;margin:0 0 10px;color:var(--mute)}
+.step h3 i{font-style:normal;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:var(--deep);color:#fff;font-size:14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px}
+.form label{font-size:14px;color:var(--mute);display:block;margin:0 0 6px}
+.form select,.form input{width:100%;min-height:52px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;font-size:17px}
+.form input:focus,.form select:focus{border-color:var(--deep);outline:none;box-shadow:0 0 0 4px #6e1c3a22}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:6px 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-weight:500;font-size:15px}
+.chips button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.acts1{display:flex;gap:12px;flex-wrap:wrap;align-items:stretch}
+.err{color:var(--bad);font-size:15px;margin:0;flex:1 1 100%}.err:empty{display:none}
+.start{min-height:60px;font-size:20px;flex:1 1 220px}
+.lawbtn{display:flex;align-items:center;gap:12px;min-height:60px;padding:8px 18px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);text-align:start;font-weight:600;flex:1 1 220px}
+.lawbtn svg{flex:none;width:38px;height:38px}
+.lawbtn small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+@media(max-width:900px){#login{grid-template-columns:minmax(0,1fr)}.art{max-height:200px}.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="login">
+  <aside class="side">
+    <div class="org">المملكة العربية السعودية – وزارة التعليم<b>مدرسة الجش الثانوية</b></div>
+    <div>
+      <h1>مراجعة <span>فيزياء 2</span></h1>
+      <p class="teach">معلم المادة: عمار المختار<small>الصف الثاني الثانوي · الفصل الدراسي الأول 1448هـ</small></p>
+    </div>
+    <svg class="art" viewBox="0 0 400 300" role="img" aria-label="رسم خطي لبندول يتأرجح وكوكب يدور" fill="none" stroke="#fff" stroke-width="2">
+      <line x1="120" y1="20" x2="280" y2="20" stroke-width="4" stroke-linecap="round"/>
+      <path d="M110 210 Q200 290 290 210" stroke-opacity=".45" stroke-dasharray="4 6"/>
+      <g class="sw"><line x1="200" y1="20" x2="200" y2="230"/><circle cx="200" cy="244" r="18" fill="#12a594" stroke="none"/></g>
+      <ellipse cx="200" cy="150" rx="185" ry="60" stroke-opacity=".25"/>
+      <g class="orb"><circle cx="385" cy="150" r="8" fill="#7fe3d6" stroke="none"/></g>
+      <g fill="#fff" stroke="none" font-family="Segoe UI,Arial" font-size="17" direction="ltr" opacity=".9">
+        <text x="10" y="70">PE = m g h</text><text x="292" y="80">p = m v</text><text x="10" y="285" fill="#7fe3d6">Q = m c ΔT</text><text x="285" y="285">τ = F r sinθ</text></g>
+    </svg>
+    <div class="stats"><div><b id="stq">142</b><small>سؤالًا متجددًا</small></div><div><b>6</b><small>فصول</small></div><div><b>6</b><small>صيغ للأسئلة</small></div></div>
+  </aside>
+  <div class="main">
+    <form class="form" id="f" novalidate>
+      <h2>أهلًا بك<small>أدخل بياناتك واختر ما تريد مراجعته.</small></h2>
+      <div class="step"><h3><i>1</i>بياناتك</h3>
+        <div class="two"><div><label for="cl">الفصل</label><select id="cl"><option value="">اختر</option></select></div>
+        <div><label for="nm">اسم الطالب</label><input id="nm" autocomplete="name" placeholder="اكتب اسمك الثلاثي"></div></div></div>
+      <div class="step"><h3><i>2</i>عدد الأسئلة</h3><div class="chips" id="cnt"></div></div>
+      <div class="step"><h3><i>3</i>فصول الكتاب</h3><div class="chips" id="chs"></div></div>
+      <div class="acts1">
+        <p class="err" id="er"></p>
+        <button class="btn start" type="submit">ابدأ المراجعة</button>
+        <button class="lawbtn" type="button" id="lawsbtn">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="6" width="44" height="52" rx="7" fill="#6e1c3a"/><text x="32" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" font-family="Arial">F=ma</text><text x="32" y="46" text-anchor="middle" font-size="13" font-weight="700" fill="#7fe3d6" font-family="Arial">τ=Fr</text></svg>
+          <span>تصفّح القوانين<small>مراجعة سريعة قبل أن تبدأ</small></span>
+        </button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<style>
+#laws{max-width:1100px;margin:0 auto;padding:20px 16px 48px}
+.lh{background:var(--deep);color:#fff;border-radius:22px;padding:24px 26px;margin-bottom:18px;background-image:radial-gradient(circle,#ffffff26 0 1.5px,transparent 2px);background-size:22px 22px}
+.lh h2{margin:0 0 6px;font-size:clamp(26px,4vw,38px);line-height:1.15}
+.lh p{margin:0;opacity:.9}
+.lc{margin:22px 0 10px;font-size:21px;display:flex;align-items:center;gap:10px}
+.lc span{background:var(--deep);color:#fff;border-radius:10px;padding:0 10px;font-size:17px}
+.lg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.law{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 10px 24px -20px #6e1c3a}
+.law .eq{direction:ltr;text-align:center;font:700 22px "Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--chip);border-radius:10px;padding:8px;margin-bottom:8px}
+.law b{display:block}
+.law small{color:var(--mute);display:block;line-height:1.5}
+.gate{position:sticky;bottom:12px;margin-top:22px;background:var(--card);border:1px solid var(--line);box-shadow:0 18px 40px -20px #6e1c3a66;border-radius:18px;padding:14px 18px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.gate label{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+
+</style>
+<section id="laws" class="hide">
+  <div class="lh"><h2>قوانين الأسئلة</h2><p>هذه القوانين التي وردت في أسئلة المراجعة، مرتبة حسب فصول الكتاب.</p></div>
+  <div id="lawlist"></div>
+  <div class="gate">
+    <b>احفظ القوانين ووحداتها، ثم ابدأ متى شئت.</b>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn soft" id="back">رجوع</button><button class="btn" id="go">ابدأ المراجعة</button></div>
+  </div>
+</section>
+
+<style>
+#quiz{max-width:880px;margin:0 auto;padding:18px 16px 40px}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.qhead{background:var(--deep);color:#fff;border-radius:20px;padding:14px 18px 16px;margin-bottom:16px}
+.qhead .who small{color:#f2cfdc}.qhead .time{color:#fff;background:#ffffff22;border-radius:99px;padding:2px 12px;font-variant-numeric:tabular-nums}
+.qhead .bar{background:#ffffff2e;margin:0}
+.who{font-weight:700}.who small{color:var(--mute);font-weight:500}
+.time{font-weight:700;color:var(--mute)}
+.bar{height:10px;background:var(--chip);border-radius:99px;overflow:hidden;margin-bottom:18px}
+.bar i{display:block;height:100%;background:var(--sand);width:0;transition:width .3s}
+.qc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(16px,3vw,28px);box-shadow:0 24px 48px -36px #6e1c3a}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:center}
+.tag{font-size:13px;font-weight:600;padding:3px 12px;border-radius:99px;background:var(--chip);color:var(--mute)}
+.qt{font-size:21px;font-weight:600;line-height:1.6;margin:6px 0 16px}
+.fig{display:block;margin:0 auto 14px;max-width:min(100%,420px);border-radius:14px;background:var(--fig);border:1px solid var(--line)}
+img.fig{background:#fff;padding:6px;max-width:min(100%,360px)}
+.fig text{font-family:"Segoe UI",Arial,sans-serif}
+.ops{display:grid;gap:10px}
+.op{display:flex;align-items:center;gap:12px;text-align:start;width:100%;min-height:56px;padding:10px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;transition:border-color .15s,background .15s}
+.op:hover{border-color:#d9a4b8}
+.op b{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--chip)}
+.op[aria-checked=true]{border-color:var(--deep);background:light-dark(#fbeef3,#3a1d29)}
+.op[aria-checked=true] b{background:var(--deep);color:#fff}
+.num{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.num input{width:min(100%,240px);min-height:52px;border-radius:12px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 22px "Segoe UI",Arial;padding:6px 14px;direction:ltr;text-align:center}
+.num span{font-weight:700;font-size:20px}
+.mt{display:grid;gap:10px}
+.mt div{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;align-items:center;padding:8px 12px;border:2px solid var(--line);border-radius:14px}
+.mt select{min-height:46px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:4px 8px;width:100%;font-size:16px}
+.op[role=checkbox] b{border-radius:8px}
+.op[role=checkbox][aria-checked=true] b::after{content:"✓"}
+.note{font-size:15px;color:var(--mute);margin:-6px 0 10px}
+.hint{margin-top:14px;padding:12px 16px;border-radius:14px;background:var(--sand2);color:var(--ink);border-inline-start:4px solid var(--sand)}
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;justify-content:space-between}
+.nav div{display:flex;gap:10px;flex-wrap:wrap}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.dots button{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px;font-weight:700}
+.dots button.a{background:var(--deep);color:#fff;border-color:var(--deep)}
+.dots button.c{outline:3px solid var(--sand)}
+</style>
+<section id="quiz" class="hide">
+  <div class="qhead"><div class="qtop"><div class="who" id="who"></div><div class="time" id="tm">00:00</div></div>
+  <div class="bar"><i id="pb"></i></div></div>
+  <div class="qc" id="qc"></div>
+  <div class="nav">
+    <div><button class="btn soft" id="pv">السابق</button><button class="btn" id="nx">التالي</button></div>
+    <div><button class="btn soft" id="hn">تلميح</button><button class="btn ghost" id="fin">إنهاء المراجعة</button></div>
+  </div>
+  <div class="dots" id="dots" aria-label="الانتقال بين الأسئلة"></div>
+</section>
+
+<style>
+.modal{position:fixed;inset:0;background:#0008;display:grid;place-items:center;padding:16px;z-index:9}
+.modal div{background:var(--card);color:var(--ink);border-radius:20px;box-shadow:0 30px 60px -20px #0008;padding:22px;max-width:420px;display:grid;gap:14px}
+.modal p{margin:0;font-size:18px}
+.modal nav{display:flex;gap:10px;flex-wrap:wrap}
+</style>
+<div class="modal hide" id="md" role="dialog" aria-modal="true"><div><p id="mdt"></p><nav><button class="btn" id="mdy">نعم، أنهِ المراجعة</button><button class="btn soft" id="mdn">متابعة</button></nav></div></div>
+
+<style>
+#res{max-width:980px;margin:0 auto;padding:20px 16px 48px}
+.cert{background:var(--card);border-radius:24px;padding:clamp(20px,4vw,44px);border:12px solid var(--deep);box-shadow:inset 0 0 0 2px var(--sand),0 30px 60px -36px #6e1c3a}
+.cert header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:700;color:var(--mute);font-size:15px}
+.cert h2{text-align:center;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:14px 0 4px}
+.cert .sub{text-align:center;color:var(--mute);margin:0}
+.cert .nm{text-align:center;font-size:clamp(28px,4.5vw,42px);font-weight:700;color:light-dark(var(--deep),#f2a9c4);margin:10px 0 0}
+.big{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;margin:22px 0}
+.ring{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;font-size:38px;font-weight:800}
+.ring span{background:var(--card);width:116px;height:116px;border-radius:50%;display:grid;place-items:center}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
+.kp div{background:var(--chip);border-radius:14px;padding:10px 12px}
+.kp b{display:block;font-size:24px}.kp small{color:var(--mute);font-size:14px}
+.grade{font-size:22px;font-weight:800}
+.grp h3{font-size:19px;margin:20px 0 8px}
+.row{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) 5.5em;gap:10px;align-items:center;margin:7px 0;font-size:15px}
+.row .tr{height:14px;background:var(--chip);border-radius:99px;overflow:hidden}
+.row .tr i{display:block;height:100%;border-radius:99px}
+.row em{font-style:normal;font-weight:700;text-align:end}
+.sig{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:26px;text-align:center;font-size:15px;color:var(--mute)}
+.sig b{display:block;color:var(--ink);font-size:17px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
+.rv .qt{font-size:18px;margin:4px 0 10px}
+.rv ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.rv li{padding:8px 12px;border-radius:10px;border:1px solid var(--line)}
+.rv li.ok{border-color:var(--ok);background:light-dark(#e6f4ec,#123d2b);font-weight:700}
+.rv li.no{border-color:var(--bad);background:light-dark(#fbe9e7,#3d1a18);text-decoration:line-through}
+.sol{margin-top:10px;padding:10px 14px;border-radius:12px;background:var(--sand2);color:var(--ink);border-inline-start:4px solid var(--sand)}
+.st{font-weight:800}.st.ok{color:var(--ok)}.st.no{color:var(--bad)}
+@media(max-width:600px){.big{grid-template-columns:minmax(0,1fr);justify-items:center}.row{grid-template-columns:minmax(0,1fr) 4.5em}.row .tr{grid-column:1/-1;grid-row:2}}
+</style>
+<section id="res" class="hide">
+  <article class="cert" id="cert"></article>
+  <div class="acts">
+    <button class="btn" id="cp">نسخ النتيجة</button>
+    <button class="btn soft" id="rw">إعادة الأخطاء فقط</button>
+    <button class="btn soft" id="nw">مراجعة جديدة</button>
+  </div>
+  <p style="color:var(--mute);font-size:15px;margin:0 0 8px">لحفظ الشهادة التقط صورة للشاشة.</p>
+  <h2 style="font-size:28px;margin:24px 0 6px">الحلول</h2>
+  <div id="rev"></div>
+</section>
+
+<script>
+{
+const IMG = {"w": "data:image/webp;base64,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"};
+// ---------- random helpers ----------
+const rnd = Math.random;
+const R = (a, b, s = 1) => +(a + s * Math.floor(rnd() * (Math.round((b - a) / s) + 1))).toFixed(4);
+const pick = a => a[Math.floor(rnd() * a.length)];
+const SUP = { '-': '⁻', 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹' };
+const fmt = x => {
+  if (x === 0) return '0';
+  const a = Math.abs(x);
+  if (a >= 1e6 || a < 1e-3) { const e = Math.floor(Math.log10(a)); const m = +(x / 10 ** e).toFixed(2); return `${m} × 10${String(e).split('').map(c => SUP[c]).join('')}`; }
+  return String(+x.toFixed(a < 1 ? 3 : 2));
+};
+// build options: correct first, then distinct distractors
+const P = (c, l, q, ans, wrongs, unit, h, s, f) => {
+  const u = unit ? ' ' + unit : '';
+  const out = [fmt(ans) + u];
+  for (const w of [...wrongs, ans * 2, ans / 2, ans * 10, ans + 1]) {
+    if (!isFinite(w)) continue;
+    const t = fmt(w) + u; if (!out.includes(t)) out.push(t); if (out.length === 4) break;
+  }
+  return { c, l, t: 2, q, o: out.map(x => '[' + x + ']'), a: 0, h, s, f, gen: 1 };
+};
+const PS = (c, l, q, ans, pool, h, s, f) => { const o = [ans]; for (const p of pool) if (!o.includes(p) && o.length < 4) o.push(p); return { c, l, t: 2, q, o: o.map(x => '[' + x + ']'), a: 0, h, s, f, gen: 1 }; };
+const Gc = 6.67e-11;
+
+const GEN = [
+// ---- الفصل 1
+v => { const m1 = R(2, 20), m2 = R(2, 20), r = R(0.5, 3, 0.5), F = Gc * m1 * m2 / r ** 2;
+  const q = v ? `كرتان من الرصاص كتلتاهما [${m1} kg] و [${m2} kg]، والمسافة بين مركزيهما [${r} m]. احسب قوة التجاذب بينهما.` : `ما مقدار قوة الجاذبية بين جسمين كتلتاهما [${m1} kg] و [${m2} kg] إذا كان البعد بين مركزيهما [${r} m]؟`;
+  return P(1, 2, q + ' [(G = 6.67 × 10⁻¹¹ N.m²/kg²)]', F, [Gc * m1 * m2 / r, Gc * (m1 + m2) / r ** 2, F * 100], 'N', '[F = G m₁ m₂ / r²] ولا تنسَ تربيع المسافة.', `[F = 6.67×10⁻¹¹ × ${m1} × ${m2} / ${r}² = ${fmt(F)} N]`, { k: 'spheres', m1: m1 + ' kg', m2: m2 + ' kg', r: r + ' m' }); },
+// ---- الفصل 2
+v => { const F = R(20, 200, 10), r = R(0.2, 0.8, 0.05), an = pick([30, 60, 90]), sn = { 30: 0.5, 60: 0.866, 90: 1 }[an], t = F * r * sn;
+  const q = v ? `يدفع شخص بابًا عند نقطة تبعد [${r} m] عن المفصلات بقوة [${F} N] تصنع زاوية [${an}°] مع الباب. ما العزم المؤثر؟` : `أثّرت قوة مقدارها [${F} N] في مفتاح شدّ بزاوية [${an}°] على بُعد [${r} m] من محور الدوران. ما مقدار العزم؟`;
+  return P(2, 2, q, t, [F * r, F / r, t * 2], 'N.m', `[τ = F r sinθ] و [sin${an}° = ${sn}]`, `[τ = ${F} × ${r} × ${sn} = ${fmt(t)} N.m]`, { k: 'wrench', F: F + ' N', r: r + ' m', a: an }); },
+v => { const r = R(0.2, 0.6, 0.05), F = R(60, 200, 10), t = +(F * r).toFixed(1), ans = t / F;
+  const q = v ? `لفك صامولة يلزم عزم مقداره [${t} N.m]، وأقصى قوة يستطيع عامل بذلها [${F} N]. ما أقل طول لذراع المفتاح؟` : `تطلّب تدوير جسم عزمًا مقداره [${t} N.m]، وأكبر قوة يمكن التأثير بها [${F} N] عموديًا. ما طول ذراع القوة اللازم؟`;
+  return P(2, 2, q, ans, [F / t, t * F, ans * 10], 'm', '[r = τ / F]', `[r = ${t} / ${F} = ${fmt(ans)} m]`, { k: 'wrench', F: F + ' N', r: '? m', a: 90 }); },
+v => { const wi = R(1, 10), wf = wi + R(4, 24, 2), t = R(2, 8), a = (wf - wi) / t, th = pick(['مروحة', 'عجلة', 'قرص دوّار']);
+  const q = v ? `تزداد السرعة الزاوية لـ${th} من [${wi} rad/s] إلى [${wf} rad/s] خلال [${t} s]. احسب التسارع الزاوي.` : `${th} سرعتها الزاوية [${wi} rad/s]، وبعد [${t} s] أصبحت [${wf} rad/s]. ما مقدار تسارعها الزاوي؟`;
+  return P(2, 2, q, a, [(wf + wi) / t, wf / t, (wf - wi) * t], 'rad/s²', '[α = (ω_f − ωᵢ) / Δt]', `[α = (${wf} − ${wi}) / ${t} = ${fmt(a)} rad/s²]`, { k: 'fan', a: wi + ' rad/s', b: wf + ' rad/s', t: t + ' s' }); },
+v => { const rc = R(20, 60, 5), vv = R(5, 30), w = vv / (rc / 100);
+  const q = v ? `إطار دراجة نصف قطره [${rc} cm]، وسرعة نقطة على حافته [${vv} m/s]. ما سرعته الزاوية؟` : `نصف قطر الحافة الخارجية لإطار [${rc} cm]، وسرعتها الخطية [${vv} m/s]. ما مقدار السرعة الزاوية للإطار؟`;
+  return P(2, 2, q, w, [vv * rc / 100, (rc / 100) / vv, vv / rc], 'rad/s', '[ω = v / r] وحوّل [cm] إلى [m].', `[ω = ${vv} / ${rc / 100} = ${fmt(w)} rad/s]`, { k: 'wheel', lab: 'v = ' + vv + ' m/s', r: rc / 100 + ' m' }); },
+v => { const r = R(1, 5), k = R(4, 20), d = r * k;
+  const q = v ? `تدحرجت كرة نصف قطرها [${r} cm] مسافة [${d} cm] دون انزلاق. ما إزاحتها الزاوية؟` : `نصف قطر الكرة في فأرة حاسوب [${r} cm]، وحُرّكت الفأرة مسافة [${d} cm]. ما الإزاحة الزاوية للكرة؟`;
+  return P(2, 2, q, k, [d * r, r / d, d + r], 'rad', '[θ = d / r]', `[θ = ${d} / ${r} = ${k} rad]`, { k: 'arc', r: r + ' cm', d: d + ' cm' }); },
+v => { const M = { 3: 'π/4', 6: 'π/2', 12: 'π', 18: '3π/2', 24: '2π', 36: '3π' }, h = pick([3, 6, 12, 18, 36]), ans = M[h] + ' rad';
+  const q = v ? `كم راديانًا تدور الأرض حول محورها خلال [${h} h]؟` : `زاوية دوران الأرض حول محورها خلال [${h} h] بوحدة [rad] تساوي:`;
+  return PS(2, 2, q, ans, Object.values(M).filter(x => x + ' rad' !== ans).sort(() => rnd() - .5).map(x => x + ' rad'), 'تدور الأرض [2π rad] كل [24 h].', `[${h} / 24 × 2π = ${M[h]} rad]`, { k: 'earth', h: h + ' h' }); },
+v => { const sec = v === 0, L = [['π/2', 15], ['π', 30], ['3π/2', 45], ['2π', 60]], [ang, tm] = pick(L), u = sec ? 's' : 'min';
+  return PS(2, 2, `يقطع عقرب ${sec ? 'الثواني' : 'الدقائق'} إزاحة زاوية قدرها [${ang} rad] خلال:`, `${tm} ${u}`, L.map(x => `${x[1]} ${u}`), `يدور عقرب ${sec ? 'الثواني' : 'الدقائق'} [2π rad] في [60 ${u}].`, `[${ang} rad] من [2π] تعني [${tm} ${u}].`, { k: 'clock', sec: sec ? 1 : 0, ang }); },
+// ---- الفصل 3
+v => { const C = [['دراجة هوائية', R(30, 60, 5), R(3, 8), 'bike'], ['لاعب', R(55, 90, 5), R(4, 9), 'run'], ['سيارة', R(800, 1500, 100), R(10, 30), 'cart'], ['عربة تسوق', R(10, 40, 5), R(1, 4), 'cart']], [n, m, vv, o] = pick(C), p = m * vv;
+  return P(3, 2, v ? `${n} كتلته [${m} kg] ويتحرك بسرعة [${vv} m/s]. ما زخمه؟` : `احسب زخم ${n} كتلتها [${m} kg] وسرعتها [${vv} m/s].`, p, [m / vv, m + vv, 0.5 * m * vv * vv], 'kg.m/s', '[p = m v]', `[p = ${m} × ${vv} = ${fmt(p)} kg.m/s]`, { k: 'move', m: m + ' kg', v: vv + ' m/s', obj: o }); },
+v => { const m1 = R(1, 6), m2 = R(1, 6), v1 = R(2, 12), w = m1 * v1 / (m1 + m2);
+  const q = v ? `عربة كتلتها [${m1} kg] تتحرك بسرعة [${v1} m/s] فتصطدم بعربة ساكنة كتلتها [${m2} kg] وتلتحمان. ما سرعتهما معًا؟` : `تصادمت عربة [${m1} kg] سرعتها [${v1} m/s] مع عربة ساكنة [${m2} kg] تصادمًا عديم المرونة. أوجد سرعتهما المشتركة.`;
+  return P(3, 2, q, w, [m1 * v1 / m2, v1, (m1 + m2) * v1 / m1], 'm/s', '[m₁v₁ = (m₁ + m₂) v]', `[${m1} × ${v1} = ${m1 + m2} × v] إذن [v = ${fmt(w)} m/s]`, { k: 'carts', m1: m1 + ' kg', v1: v1 + ' m/s', m2: m2 + ' kg' }); },
+v => { const C = [['قرص هوكي', R(20, 60, 5), R(0.1, 0.3, 0.02), 1], ['كرة تنس', R(5, 20), R(0.2, 0.6, 0.1), 0], ['كرة جولف', R(100, 400, 50), R(0.002, 0.01, 0.002), 0]], [n, F, t, pk] = pick(C), I = F * t;
+  return P(3, 2, v ? `ضرب لاعب ${n} بقوة [${F} N] مدة [${t} s]. ما مقدار الدفع؟` : `أثّرت قوة [${F} N] في ${n} خلال [${t} s]. احسب الدفع المؤثر فيها.`, I, [F / t, t / F, F + t], 'N.s', '[I = F Δt]', `[I = ${F} × ${t} = ${fmt(I)} N.s]`, { k: 'hit', F: F + ' N', t: t + ' s', puck: pk }); },
+v => { const m = R(10, 50, 5), vi = R(300, 600, 25), vf = R(100, vi - 100, 25), M = R(1, 4, 0.5), V = m / 1000 * (vi - vf) / M, tg = v ? 'قطعة خشب' : 'كيس طحين';
+  return P(3, 2, `رصاصة كتلتها [${m} g] سرعتها [${vi} m/s] اخترقت ${tg} ساكنًا كتلته [${M} kg] على سطح أملس، وخرجت بسرعة [${vf} m/s]. ما سرعة ${tg} بعد خروج الرصاصة؟`, V, [m / 1000 * vi / M, m / 1000 * vf / M, m * (vi - vf) / M], 'm/s', 'حوّل [g] إلى [kg]، ثم: الزخم الذي فقدته الرصاصة = الزخم الذي اكتسبه الجسم.', `[${m / 1000} × (${vi} − ${vf}) = ${M} × V] إذن [V = ${fmt(V)} m/s]`, { k: 'bullet', m: m + ' g', vi: vi + ' m/s', M: M + ' kg', vf: vf + ' m/s' }); },
+v => { const m = R(100, 1500, 50), vi = R(2, 15), vf = vi + R(5, 20), t = R(4, 60, 2), dp = m * (vf - vi), F = dp / t, n = m > 500 ? 'سيارة' : 'عربة ثلج';
+  return v ? P(3, 2, `${n} كتلتها [${m} kg] زادت سرعتها من [${vi} m/s] إلى [${vf} m/s] خلال [${t} s]. ما متوسط القوة المحصلة المؤثرة فيها؟`, F, [dp, dp * t, (vf - vi) / t], 'N', 'احسب [Δp] أولًا ثم اقسم على الزمن.', `[Δp = ${m} × ${vf - vi} = ${fmt(dp)}] و [F = ${fmt(dp)} / ${t} = ${fmt(F)} N]`, { k: 'move', m: m + ' kg', v: vi + ' → ' + vf + ' m/s', obj: 'cart' })
+    : P(3, 2, `سرّع سائق ${n} كتلتها [${m} kg] من [${vi} m/s] إلى [${vf} m/s]. ما التغير في زخمها؟`, dp, [m * vf, m * vi, dp / 10], 'kg.m/s', '[Δp = m (v_f − vᵢ)]', `[Δp = ${m} × (${vf} − ${vi}) = ${fmt(dp)} kg.m/s]`, { k: 'move', m: m + ' kg', v: vi + ' → ' + vf + ' m/s', obj: 'cart' }); },
+// ---- الفصل 4
+v => { const F = R(4, 20, 2), d = R(2, 10), W = v ? F * d : F * d / 2;
+  return P(4, 3, v ? `يبيّن المنحنى قوة ثابتة مقدارها [${F} N] أزاحت جسمًا [${d} m] في اتجاهها. ما الشغل المبذول؟` : `يبيّن منحنى (القوة – الإزاحة) قوة تزداد بانتظام من صفر إلى [${F} N] خلال إزاحة [${d} m]. ما الشغل المبذول؟`, W, v ? [F * d / 2, F + d, F / d] : [F * d, F + d, F * d / 4], 'J', 'الشغل = المساحة تحت منحنى (القوة – الإزاحة).', v ? `مساحة المستطيل: [W = ${F} × ${d} = ${W} J]` : `مساحة المثلث: [W = ½ × ${d} × ${F} = ${W} J]`, { k: 'graph', x: 'd (m)', y: 'F (N)', shape: v ? 'rect' : 'tri', X: d, Y: F }); },
+v => { const w = R(200, 1200, 25), h = R(5, 30), t = R(5, 30), Pw = w * h / t;
+  return P(4, 2, v ? `ترفع رافعة بناء حمولة وزنها [${w} N] مسافة [${h} m] خلال [${t} s]. ما قدرتها؟` : `رُفع صندوق وزنه [${w} N] رأسيًا مسافة [${h} m] بمحرك خلال [${t} s]. ما القدرة التي يولّدها المحرك؟`, Pw, [w * h, w * t / h, w / t], 'W', 'احسب الشغل [W = F d] ثم [P = W / t].', `[P = ${w} × ${h} / ${t} = ${fmt(Pw)} W]`, { k: 'lift', w: w + ' N', h: h + ' m', t: t + ' s' }); },
+v => { const I = pick([1.2, 1.5, 2, 2.5, 4, 5, 6]), e = pick([0.5, 0.6, 0.75, 0.8, 0.9]), M = +(I * e).toFixed(2);
+  return P(4, 2, v ? `رافعة فائدتها الميكانيكية [${M}] وفائدتها الميكانيكية المثالية [${I}]. ما كفاءتها؟` : `ما كفاءة آلة فائدتها الميكانيكية [${M}] وفائدتها الميكانيكية المثالية [${I}]؟`, e * 100, [I / M * 100, M * I * 100, (I - M) * 100], '%', '[e = (MA / IMA) × 100] والكفاءة لا تزيد على [100 %].', `[e = ${M} / ${I} × 100 = ${fmt(e * 100)} %]`, { k: 'lever' }); },
+v => { const C = [['كرة قدم', R(0.4, 0.6, 0.1), R(10, 30, 2), 'ball'], ['عربة ثلج', R(2, 10), R(2, 8), 'cart'], ['كرة', R(1, 5), R(2, 10), 'ball'], ['سيارة', R(800, 1500, 100), R(10, 30, 5), 'cart']], [n, m, vv, o] = pick(C), K = 0.5 * m * vv * vv;
+  return P(4, 2, v ? `${n} كتلتها [${m} kg] تتحرك بسرعة [${vv} m/s]. ما طاقتها الحركية؟` : `احسب الطاقة الحركية لـ${n} كتلتها [${m} kg] وسرعتها [${vv} m/s].`, K, [0.5 * m * vv, m * vv * vv, 0.5 * m * m * vv], 'J', '[KE = ½ m v²] ولا تنسَ تربيع السرعة.', `[KE = ½ × ${m} × ${vv}² = ${fmt(K)} J]`, { k: 'move', m: m + ' kg', v: vv + ' m/s', obj: o }); },
+v => { const F = R(10, 100, 5), d = R(2, 20), W = F * d;
+  return P(4, 2, v ? `يدفع عامل صندوقًا بقوة أفقية [${F} N] مسافة [${d} m]. ما الشغل الذي بذله؟` : `يسحب طفل عربة أفقيًا مسافة [${d} m] بقوة [${F} N]. ما الشغل المبذول؟`, W, [F / d, F + d, d / F], 'J', '[W = F d] والقوة في اتجاه الحركة.', `[W = ${F} × ${d} = ${fmt(W)} J]`, { k: 'push', F: F + ' N', d: d + ' m' }); },
+v => { const m = v ? R(80, 200, 10) : R(2, 10), h = v ? R(4, 12) : R(1, 3, 0.5), W = m * 9.8 * h;
+  return P(4, 2, v ? `ما الشغل اللازم لرفع ثلاجة كتلتها [${m} kg] إلى طابق يرتفع [${h} m] عن الشارع؟ [(g = 9.8 m/s²)]` : `ترفع حقيبة كتلتها [${m} kg] من الأرض إلى رف ارتفاعه [${h} m]. ما الشغل الذي تبذله؟ [(g = 9.8 m/s²)]`, W, [m * h, m * 9.8, m * h / 9.8], 'J', 'القوة اللازمة = الوزن [m g]، والمسافة = الارتفاع.', `[W = ${m} × 9.8 × ${h} = ${fmt(W)} J]`, { k: 'cliff', m: m + ' kg', h: h + ' m', house: v ? 1 : 0, shelf: v ? 0 : 1 }); },
+// ---- الفصل 5
+v => { const g = pick([9.8, 10]), m = v ? R(40, 90, 5) : R(5, 30), h = v ? R(20, 80, 5) : R(30, 120, 10), E = m * g * h;
+  return P(5, 2, v ? `متسلق كتلته [${m} kg] على صخرة ارتفاعها [${h} m]. ما طاقة وضعه بالنسبة إلى الأرض؟ [(g = ${g} m/s²)]` : `تستقر صخرة كتلتها [${m} kg] على حافة جرف ارتفاعه [${h} m]. ما طاقة وضعها بالنسبة إلى قاعدة الجرف؟ [(g = ${g} m/s²)]`, E, [m * h, m * g, 0.5 * m * g * h], 'J', '[PE = m g h]', `[PE = ${m} × ${g} × ${h} = ${fmt(E)} J]`, { k: 'cliff', m: m + ' kg', h: h + ' m' }); },
+v => { const ke = R(10, 80, 5), pe = R(10, 80, 5), me = ke + pe;
+  return v ? P(5, 2, `كرة طاقتها الحركية [${ke} J] وطاقة وضعها [${pe} J]. ما طاقتها الميكانيكية؟`, me, [Math.abs(pe - ke), ke * pe, pe / ke], 'J', 'الطاقة الميكانيكية = مجموع الطاقتين.', `[ME = ${ke} + ${pe} = ${me} J]`, { k: 'bars', ke, pe, ask: 'me' })
+    : P(5, 2, `جسم طاقته الميكانيكية [${me} J] وطاقته الحركية [${ke} J]. ما طاقة وضعه؟`, pe, [me + ke, ke, me], 'J', '[ME = KE + PE]', `[PE = ${me} − ${ke} = ${pe} J]`, { k: 'bars', ke, pe, ask: 'pe' }); },
+// ---- الفصل 6
+v => { if (v) { const k = R(200, 450, 5); return P(6, 2, `درجة حرارة جسم [${k} K]. كم تساوي بالسيلزيوس؟`, k - 273, [k + 273, 273 - k, k], '°C', '[T_C = T_K − 273]', `[${k} − 273 = ${k - 273} °C]`, { k: 'thermo', c: '? °C', kv: k + ' K' }); }
+  const c = R(-60, 150, 5); return P(6, 2, `إذا كانت درجة الحرارة [${c} °C]، فكم تساوي على مقياس كلفن؟`, c + 273, [c - 273, 273 - c, c], 'K', '[T_K = T_C + 273]', `[${c} + 273 = ${c + 273} K]`, { k: 'thermo', c: c + '°C', kv: '? K' }); },
+v => { const M = [['الحديد', 450], ['الماء', 4180], ['الألمنيوم', 897], ['النحاس', 385]], [n, cc] = v ? M[1] : pick([M[0], M[2], M[3]]), m = R(0.5, 5, 0.5), Ti = R(10, 40, 5), Tf = Ti + R(20, 80, 5), Q = m * cc * (Tf - Ti);
+  return P(6, 2, `سُخّنت كتلة من ${n} مقدارها [${m} kg] من [${Ti} °C] إلى [${Tf} °C]. ما كمية الحرارة التي اكتسبتها؟ [(c = ${cc} J/kg.K)]`, Q, [m * cc * Tf, m * cc * Ti, cc * (Tf - Ti)], 'J', '[Q = m c ΔT] واحسب [ΔT] أولًا.', `[Q = ${m} × ${cc} × ${Tf - Ti} = ${fmt(Q)} J]`, { k: 'heat', m: m + ' kg', a: Ti + '°C', b: Tf + '°C', water: v }); },
+];
+
+// t:3 إدخال الناتج (n: answer, u: unit, tol: relative) · t:4 توصيل (L: left items, Rr: right items in matching order) · t:5 اختر كل الإجابات الصحيحة (o, ans: indices)
+const EXTRA = [
+{c:2,l:2,t:3,q:'عجلة نصف قطرها [0.5 m] تدور بسرعة زاوية [12 rad/s]. ما السرعة الخطية لنقطة على حافتها؟',n:6,u:'m/s',h:'[v = r ω]',s:'[v = 0.5 × 12 = 6 m/s]',f:{k:'wheel',lab:'ω = 12 rad/s',r:'0.5 m'}},
+{c:2,l:2,t:3,q:'دار قرص إزاحة زاوية قدرها [6 rad] خلال [2 s]. ما سرعته الزاوية المتوسطة؟',n:3,u:'rad/s',h:'[ω = Δθ / Δt]',s:'[ω = 6 / 2 = 3 rad/s]'},
+{c:2,l:2,t:3,q:'كم راديانًا في [3] دورات كاملة؟ (استخدم [π = 3.14])',n:18.84,u:'rad',tol:.01,h:'الدورة الواحدة = [2π rad].',s:'[3 × 2 × 3.14 = 18.84 rad]'},
+{c:4,l:2,t:3,q:'آلة بُذل عليها شغل مقداره [500 J] فأنتجت شغلًا مقداره [400 J]. ما كفاءتها؟',n:80,u:'%',h:'[e = (W₀ / Wᵢ) × 100]',s:'[e = 400 / 500 × 100 = 80 %]',f:{k:'lever'}},
+{c:4,l:2,t:3,q:'رافعة ترفع حملًا مقداره [600 N] عند التأثير فيها بقوة [200 N]. ما فائدتها الميكانيكية؟',n:3,u:'',h:'[MA = F_r / F_e] (قوة المقاومة ÷ القوة المبذولة).',s:'[MA = 600 / 200 = 3]',f:{k:'lever'}},
+{c:4,l:2,t:3,q:'في آلة تتحرك القوة المبذولة [3 m] بينما تتحرك المقاومة [0.5 m]. ما الفائدة الميكانيكية المثالية؟',n:6,u:'',h:'[IMA = d_e / d_r]',s:'[IMA = 3 / 0.5 = 6]'},
+{c:4,l:2,t:3,q:'محرك قدرته [2 hp]. كم تساوي قدرته بالواط؟',n:1492,u:'W',h:'[1 hp = 746 W]',s:'[2 × 746 = 1492 W]'},
+{c:6,l:2,t:3,q:'اكتسب نظام [500 J] من الحرارة وبذل شغلًا مقداره [200 J] على المحيط. ما التغير في طاقته الداخلية؟',n:300,u:'J',h:'[ΔU = Q − W]',s:'[ΔU = 500 − 200 = 300 J]'},
+{c:3,l:3,t:3,q:'كرة كتلتها [0.2 kg] تتحرك بسرعة [10 m/s] نحو جدار، فارتدت بالسرعة نفسها في الاتجاه المعاكس. ما مقدار التغير في زخمها؟',n:4,u:'kg.m/s',h:'انتبه للإشارة: السرعة النهائية [−10 m/s].',s:'[Δp = 0.2 × (−10 − 10) = −4] ومقداره [4 kg.m/s].',f:{k:'move',m:'0.2 kg',v:'10 m/s',obj:'ball'}},
+{c:1,l:3,t:3,q:'كوكب (أ) متوسط بعده عن الشمس أربعة أضعاف بعد كوكب (ب). كم مرة يساوي الزمن الدوري للكوكب (أ) الزمن الدوري للكوكب (ب)؟',n:8,u:'مرات',h:'[(Tₐ / T_b)² = (rₐ / r_b)³ = 4³]',s:'[(Tₐ / T_b)² = 64] إذن [Tₐ / T_b = 8].',f:{k:'orbit'}},
+{c:5,l:3,t:3,q:'سقطت كرة كتلتها [2 kg] من ارتفاع [5 m]. ما طاقتها الحركية لحظة وصولها إلى الأرض بإهمال مقاومة الهواء؟ [(g = 10 m/s²)]',n:100,u:'J',h:'تتحول طاقة الوضع كلها إلى طاقة حركية.',s:'[KE = PE = 2 × 10 × 5 = 100 J]',f:{k:'cliff',m:'2 kg',h:'5 m',shelf:1}},
+{c:4,l:3,t:3,q:'جسم كتلته [4 kg] وطاقته الحركية [50 J]. ما سرعته؟',n:5,u:'m/s',h:'[v = √(2 KE / m)]',s:'[v = √(2 × 50 / 4) = √25 = 5 m/s]'},
+
+{c:2,l:0,t:4,q:'صِل كل كمية بوحدة قياسها:',L:['الإزاحة الزاوية','السرعة الزاوية','التسارع الزاوي','العزم'],Rr:['[rad]','[rad/s]','[rad/s²]','[N.m]'],h:'ابدأ بالأبسط: الإزاحة الزاوية لا زمن فيها.',s:'rad – rad/s – rad/s² – N.m'},
+{c:3,l:0,t:4,q:'صِل كل كمية بوحدة قياسها:',L:['الزخم','الدفع','القوة','الكتلة'],Rr:['[kg.m/s]','[N.s]','[N]','[kg]'],h:'الدفع = القوة × الزمن.',s:'kg.m/s – N.s – N – kg'},
+{c:4,l:0,t:4,q:'صِل كل كمية بالعلاقة التي تُحسب بها:',L:['الشغل','القدرة','الطاقة الحركية','الكفاءة'],Rr:['[F d cosθ]','[W / t]','[½ m v²]','[(MA / IMA) × 100]'],h:'القدرة معدل بذل الشغل.',s:'الشغل [F d cosθ]، القدرة [W / t]، الطاقة الحركية [½ m v²]، الكفاءة [(MA / IMA) × 100].'},
+{c:1,l:0,t:4,q:'صِل كل قانون بنصه:',L:['قانون كبلر الأول','قانون كبلر الثاني','قانون كبلر الثالث','قانون الجذب الكوني'],Rr:['مدارات الكواكب إهليلجية','مساحات متساوية في أزمنة متساوية','[T²] يتناسب مع [r³]','[F = G m₁m₂ / r²]'],h:'الأول عن شكل المدار، والثاني عن المساحات.',s:'الأول: المدار إهليلجي، الثاني: المساحات، الثالث: [T² ∝ r³]، الجذب الكوني: [F = G m₁m₂ / r²].'},
+{c:6,l:1,t:4,q:'صِل كل مفهوم بوصفه:',L:['التوصيل','الحمل','الإشعاع','الحرارة النوعية'],Rr:['انتقال الحرارة بالتلامس المباشر','انتقال الحرارة بحركة المائع','انتقال الحرارة بالموجات الكهرومغناطيسية','الطاقة اللازمة لرفع درجة حرارة [1 kg] بمقدار [1 K]'],h:'الحمل يحدث في السوائل والغازات.',s:'التوصيل بالتلامس، الحمل بحركة المائع، الإشعاع بالموجات، الحرارة النوعية لكل [1 kg] و [1 K].'},
+{c:3,l:1,t:4,q:'صِل كل نوع تصادم أو نظام بوصفه:',L:['التصادم المرن','التصادم عديم المرونة','التصادم فوق المرن','النظام المعزول'],Rr:['تبقى الطاقة الحركية ثابتة','تقل الطاقة الحركية وقد تلتحم الأجسام','تزداد الطاقة الحركية بعد التصادم','محصلة القوى الخارجية عليه صفر'],h:'«فوق المرن» تعني زيادة.',s:'المرن: ثبات KE، عديم المرونة: نقصها، فوق المرن: زيادتها، المعزول: محصلة القوى صفر.'},
+{c:5,l:1,t:4,q:'صِل كل مثال بنوع الطاقة الأبرز فيه:',L:['كرة على رف مرتفع','نابض مضغوط','سيارة مسرعة','كتلة الجسم وهو ساكن'],Rr:['طاقة وضع الجاذبية','طاقة الوضع المرونية','الطاقة الحركية','الطاقة السكونية'],h:'الطاقة السكونية [E₀ = m c²].',s:'رف: وضع جاذبية، نابض: وضع مرونية، سيارة: حركية، الكتلة: سكونية.'},
+{c:4,l:1,t:4,q:'صِل كل أداة بنوع الآلة البسيطة:',L:['المقص','المنحدر','السكين','مقبض الباب'],Rr:['رافعة','مستوى مائل','إسفين','عجلة ومحور'],h:'المقص ذراعان حول نقطة ارتكاز.',s:'المقص رافعة، المنحدر مستوى مائل، السكين إسفين، المقبض عجلة ومحور.'},
+
+{c:2,l:1,t:5,q:'اختر كل العوامل التي يعتمد عليها العزم:',o:['مقدار القوة','طول ذراع القوة','الزاوية بين القوة والذراع','كتلة المفتاح'],ans:[0,1,2],h:'[τ = F r sinθ]',s:'يعتمد على F و r و θ، ولا يعتمد على كتلة المفتاح.',f:{k:'wrench',F:'F',r:'r',a:60}},
+{c:5,l:1,t:5,q:'اختر كل ما تعتمد عليه طاقة وضع الجاذبية الأرضية:',o:['الكتلة','الارتفاع عن مستوى الإسناد','تسارع الجاذبية','سرعة الجسم'],ans:[0,1,2],h:'[PE = m g h]',s:'الكتلة والارتفاع وتسارع الجاذبية.'},
+{c:3,l:1,t:5,q:'اختر الكميات المتجهة:',o:['الزخم','الدفع','السرعة المتجهة','الكتلة','الطاقة الحركية'],ans:[0,1,2],h:'الكمية المتجهة لها مقدار واتجاه.',s:'الزخم والدفع والسرعة المتجهة؛ أما الكتلة والطاقة فكميات قياسية.'},
+{c:4,l:0,t:5,q:'اختر الآلات البسيطة:',o:['البكرة','البرغي','الإسفين','الدراجة','السيارة'],ans:[0,1,2],h:'الدراجة والسيارة تتكوّنان من آلات كثيرة.',s:'البكرة والبرغي والإسفين.'},
+{c:6,l:0,t:5,q:'اختر طرق انتقال الطاقة الحرارية:',o:['التوصيل','الحمل','الإشعاع','التبخر'],ans:[0,1,2],h:'ثلاث طرق.',s:'التوصيل والحمل والإشعاع.'},
+{c:1,l:1,t:5,q:'اختر العبارات الصحيحة عن حركة الكواكب:',o:['مداراتها إهليلجية','تزداد سرعة الكوكب كلما اقترب من الشمس','مربع الزمن الدوري يتناسب مع مكعب متوسط البعد','للكواكب كلها الزمن الدوري نفسه'],ans:[0,1,2],h:'تذكّر قوانين كبلر الثلاثة.',s:'العبارات الثلاث الأولى هي قوانين كبلر، أما الأخيرة فخطأ.',f:{k:'orbit',sweep:1}},
+{c:3,l:1,t:5,q:'في التصادم عديم المرونة:',o:['يكون الزخم محفوظًا','تقل الطاقة الحركية','قد تلتحم الأجسام بعد التصادم','تزداد الطاقة الحركية'],ans:[0,1,2],h:'الزخم محفوظ في كل التصادمات في النظام المعزول.',s:'الزخم محفوظ، والطاقة الحركية تقل، وقد تلتحم الأجسام.'},
+{c:4,l:1,t:5,q:'يكون الشغل المبذول صفرًا عندما:',o:['تكون القوة عمودية على الإزاحة','لا توجد إزاحة','تكون القوة في اتجاه الحركة','تكون القوة عكس اتجاه الحركة'],ans:[0,1],h:'[W = F d cosθ]',s:'عندما [θ = 90°] أو [d = 0]. القوة عكس الحركة تبذل شغلًا سالبًا لا صفرًا.'},
+{c:2,l:1,t:5,q:'اختر العبارات الصحيحة عن الجسم الجاسئ الدوّار:',o:['لجميع نقاطه السرعة الزاوية نفسها','تزداد السرعة الخطية للنقطة بابتعادها عن المحور','الدوران عكس عقارب الساعة موجب','تسارعه الزاوي صفر دائمًا'],ans:[0,1,2],h:'[v = r ω]',s:'الثلاث الأولى صحيحة، أما التسارع الزاوي فيكون صفرًا فقط عند ثبات السرعة الزاوية.',f:{k:'wheel',ccw:1,lab:'+θ'}},
+{c:6,l:1,t:5,q:'اختر العبارات الصحيحة:',o:['تتدفق الحرارة تلقائيًا من الأسخن إلى الأبرد','الصفر المطلق [0 K] يساوي [−273 °C]','يمتص الماء حرارة كبيرة لأن حرارته النوعية عالية','يمكن أن تكون درجة الحرارة بالكلفن سالبة'],ans:[0,1,2],h:'مقياس كلفن يبدأ من الصفر المطلق.',s:'الثلاث الأولى صحيحة، ولا توجد درجات كلفن سالبة.'},
+];
+
+const STATIC = [{"c":1,"l":0,"t":0,"q":"حسب قانون كبلر الأول فإن مدارات الكواكب:","o":["إهليلجية","دائرية","خطية","كروية"],"a":0,"h":"تقع الشمس في إحدى بؤرتي المدار.","s":"تتحرك الكواكب في مدارات إهليلجية تقع الشمس في إحدى بؤرتيها.","f":{"k":"orbit"}},{"c":1,"l":0,"t":0,"q":"وَفق مبدأ التكافؤ فإن كتلة القصور ........ كتلة الجاذبية:","o":["أكبر من","أصغر من","تساوي","ضعف"],"a":2,"h":"اسم المبدأ نفسه يدلّك على الإجابة.","s":"كتلة القصور تساوي كتلة الجاذبية."},{"c":1,"l":0,"t":0,"q":"لقياس قوة الجذب بين جسمين نستخدم ميزان:","o":["القصور","المقذوف","كافندش","ذي الكفتين"],"a":2,"h":"العالم الذي قاس ثابت الجذب الكوني [G].","s":"ميزان كافندش."},{"c":1,"l":1,"t":0,"q":"كلما اقترب الكوكب من الشمس في أثناء دورانه فإن سرعته:","o":["تبقى ثابتة","صفر","تقل","تزداد"],"a":3,"h":"قانون كبلر الثاني: مساحات متساوية في أزمنة متساوية.","s":"يقطع مسافة أكبر في الزمن نفسه عندما يكون قريبًا، فتزداد سرعته.","f":{"k":"orbit","sweep":1}},{"c":1,"l":0,"t":0,"q":"الخط الوهمي الواصل بين الشمس والكوكب يمسح مساحات متساوية في أزمنة متساوية. هذا نص:","o":["قانون كبلر الأول","قانون كبلر الثاني","قانون كبلر الثالث","قانون الجذب الكوني"],"a":1,"h":"لاحظ أن الحديث عن المساحات والأزمنة.","s":"قانون كبلر الثاني.","f":{"k":"orbit","sweep":1}},{"c":1,"l":0,"t":0,"q":"ينص قانون كبلر الثالث على أن مربع الزمن الدوري للكوكب يتناسب طرديًا مع:","o":["مكعب متوسط بعده عن الشمس","مربع بعده عن الشمس","كتلة الكوكب","سرعة الكوكب"],"a":0,"h":"[(Tₐ / T_b)² = (rₐ / r_b)³]","s":"مربع الزمن الدوري يتناسب مع مكعب متوسط البعد عن الشمس."},{"c":1,"l":0,"t":0,"q":"الكمية التي تحدد مقدار قوة الجاذبية بين جسمين:","o":["كتلة الجاذبية","كتلة القصور","الوزن الظاهري","التسارع"],"a":0,"h":"كتلة ترتبط بالجذب لا بمقاومة التغيّر في الحركة.","s":"كتلة الجاذبية."},{"c":1,"l":0,"t":0,"q":"الزمن الدوري لمذنب هيل-بوب يساوي:","o":["67 سنة","76 سنة","4200 سنة","2400 سنة"],"a":3,"h":"مذنب بعيد جدًا عن الشمس، فزمنه الدوري طويل جدًا.","s":"الزمن الدوري لمذنب هيل-بوب نحو 2400 سنة."},{"c":1,"l":1,"t":1,"q":"تُعدّ كتلة الشمس من العوامل المؤثرة في الزمن الدوري لدوران الكوكب حولها.","a":0,"h":"[T = 2π √(r³ / G mₛ)]","s":"صح: الزمن الدوري يعتمد على كتلة الشمس ونصف قطر المدار."},{"c":1,"l":0,"t":1,"q":"العالم كوبرنيكوس هو من قام بحساب ثابت الجذب الكوني [G].","a":1,"h":"من صمّم الميزان الذي قاس قوة الجذب بين كرات الرصاص؟","s":"خطأ: الذي قاسه هو العالم كافندش."},{"c":2,"l":0,"t":0,"q":"مقياس لمقدرة القوة على إحداث دوران حول محور:","o":["الزخم","الضغط","الشغل","العزم"],"a":3,"h":"يرتبط بذراع القوة.","s":"العزم [τ = F r sinθ]."},{"c":2,"l":1,"t":0,"q":"يدور إطار لعبة بسرعة زاوية ثابتة مقدارها [1500 rad/s]، فإن تسارعه الزاوي يساوي:","o":["[5 rad/s²]","[0 rad/s²]","[300 rad/s²]","[1500 rad/s²]"],"a":1,"h":"هل تتغير السرعة الزاوية؟","s":"السرعة الزاوية ثابتة، إذن التسارع الزاوي = صفر.","f":{"k":"wheel","lab":"ω ثابتة"}},{"c":2,"l":0,"t":0,"q":"التغيّر في السرعة الزاوية خلال وحدة الزمن يُسمّى:","o":["السرعة الزاوية","القوة الطاردة المركزية","التسارع الزاوي","الإزاحة الزاوية"],"a":2,"h":"تذكّر تعريف التسارع في الحركة الخطية.","s":"التسارع الزاوي [α = Δω / Δt]."},{"c":2,"l":0,"t":0,"q":"يقع مركز الكتلة للإنسان البالغ وهو واقف:","o":["في أسفل السرة","في اليدين","في الرجلين","في الرأس"],"a":0,"h":"قريبًا من منتصف الجسم.","s":"أسفل السرة بقليل."},{"c":2,"l":3,"t":0,"q":"أيّ القوتين [FA] أم [FB] تُحدث عزمًا أكبر لتدوير الصامولة حول المحور [O]، علمًا بأن القوتين متساويتان في المقدار؟","o":["[FB] لأن ذراعها أطول","[FA] لأن ذراعها أقصر","العزمان متساويان لأن القوتين متساويتان","[FA] لأنها أقرب إلى المحور"],"a":0,"h":"العزم يعتمد على بُعد نقطة تأثير القوة عن محور الدوران.","s":"[FB]؛ ذراعها أطول، والعزم [τ = F r sinθ] يزداد بزيادة الذراع.","f":{"img":"w"}},{"c":2,"l":0,"t":0,"q":"تكون الإزاحة الزاوية موجبة:","o":["عندما يدور الجسم مع عقارب الساعة","عندما يدور الجسم عكس عقارب الساعة","عندما يدور الجسم في أي اتجاه","عندما ينقلب الجسم"],"a":1,"h":"الاصطلاح المتّبع في الكتاب للاتجاه الموجب.","s":"الدوران عكس عقارب الساعة موجب.","f":{"k":"wheel","ccw":1,"lab":"+θ"}},{"c":2,"l":0,"t":0,"q":"عدد الدورات الكاملة التي يتمها الجسم في الثانية الواحدة يُعرف بـ:","o":["التردد الزاوي","الزمن الدوري","السرعة الزاوية","التسارع الزاوي"],"a":0,"h":"كلمة «عدد الدورات في الثانية» تذكّرك بالتردد.","s":"التردد الزاوي."},{"c":2,"l":0,"t":0,"q":"المسافة العمودية من محور الدوران إلى خط تأثير القوة:","o":["ذراع القوة","العزم","نصف القطر","الإزاحة الزاوية"],"a":0,"h":"هي [r sinθ] في قانون العزم.","s":"ذراع القوة.","f":{"k":"wrench","F":"F","r":"r","a":60}},{"c":2,"l":0,"t":0,"q":"حركة قرص الحاسوب المدمج [(CD)] حركة:","o":["خطية","دورانية","اهتزازية"],"a":1,"h":"يدور القرص حول محور ثابت.","s":"حركة دورانية.","f":{"k":"wheel","lab":"CD","disc":1}},{"c":2,"l":0,"t":0,"q":"زاوية الدوران التي تعادل [1/2π] من الدورة الكاملة هي:","o":["الجراد","الدرجة","الراديان"],"a":2,"h":"الدورة الكاملة [2π rad].","s":"الراديان."},{"c":2,"l":1,"t":0,"q":"جسم دار دورة كاملة، فإن زاوية دورانه بوحدة الراديان تساوي:","o":["[π]","[2π]","[4π]"],"a":1,"h":"الدورة الكاملة = 360°.","s":"[360° = 2π rad]"},{"c":2,"l":0,"t":0,"q":"وحدة قياس الإزاحة الزاوية هي:","o":["[rad/s²]","[rad/s]","[rad]"],"a":2,"h":"الإزاحة زاوية، لا يدخل فيها الزمن.","s":"الراديان [rad]."},{"c":2,"l":1,"t":0,"q":"إذا كان التغير في السرعة الزاوية سالبًا فإن التسارع الزاوي:","o":["موجب","سالب","ليس له إشارة"],"a":1,"h":"[α = Δω / Δt] والزمن موجب دائمًا.","s":"سالب."},{"c":2,"l":0,"t":0,"q":"الإزاحة الزاوية مقسومة على الزمن الذي يتطلبه حدوثها:","o":["السرعة الزاوية المتجهة","التسارع الزاوي","التردد الزاوي","العزم"],"a":0,"h":"[Δθ / Δt]","s":"السرعة الزاوية المتجهة [ω]."},{"c":2,"l":0,"t":0,"q":"التغير في الزاوية في أثناء دوران الجسم:","o":["الإزاحة الزاوية","السرعة الزاوية","التسارع الزاوي","ذراع القوة"],"a":0,"h":"رمزها [Δθ].","s":"الإزاحة الزاوية."},{"c":3,"l":0,"t":0,"q":"العلاقة [F Δt = m Δv] تمثل نظرية:","o":["الدفع – الزخم","القوة – الزخم","القوة – الزمن","الدفع"],"a":0,"h":"الطرف الأيسر هو الدفع.","s":"نظرية الدفع – الزخم."},{"c":3,"l":1,"t":1,"q":"في التصادم عديم المرونة يكون الزخم الكلي للنظام محفوظًا.","a":0,"h":"الذي يُفقد في هذا التصادم جزء من الطاقة الحركية، لا الزخم.","s":"صح: الزخم محفوظ في كل التصادمات في النظام المعزول."},{"c":3,"l":0,"t":0,"q":"يسمى النظام الذي لا يكتسب كتلة ولا يفقدها:","o":["النظام المغلق","النظام المفتوح","النظام المعزول","النظام المحفوظ"],"a":0,"h":"الكتلة لا تدخل إليه ولا تخرج منه.","s":"النظام المغلق."},{"c":3,"l":0,"t":0,"q":"حاصل ضرب كتلة الجسم في سرعته المتجهة:","o":["العزم","الزخم","الدفع","الشغل"],"a":1,"h":"[p = m v]","s":"الزخم."},{"c":3,"l":1,"t":1,"q":"يعتمد الارتداد (مثل ارتداد البندقية) على قانون نيوتن الأول.","a":1,"h":"لكل فعل رد فعل... وحفظ الزخم.","s":"خطأ: يُفسَّر بحفظ الزخم وقانون نيوتن الثالث."},{"c":3,"l":1,"t":0,"q":"دفع القوة المتغيرة يساوي عدديًا المساحة تحت منحنى العلاقة بين:","o":["القوة والزمن","القوة والإزاحة","القوة والسرعة"],"a":0,"h":"[I = F Δt]","s":"المساحة تحت منحنى (القوة – الزمن).","f":{"k":"graph","x":"t (s)","y":"F (N)","shape":"hill"}},{"c":3,"l":0,"t":0,"q":"اتجاه الدفع يكون:","o":["في نفس اتجاه القوة","عكس اتجاه القوة","عموديًا على اتجاه القوة"],"a":0,"h":"الدفع = القوة × الزمن، والزمن كمية قياسية.","s":"في اتجاه القوة."},{"c":3,"l":0,"t":0,"q":"اتجاه زخم جسم ........ سرعته المتجهة.","o":["عمودي على","في نفس اتجاه","بعكس اتجاه"],"a":1,"h":"[p = m v] والكتلة موجبة.","s":"في نفس اتجاه السرعة المتجهة."},{"c":3,"l":1,"t":0,"q":"تعمل الوسائد الهوائية في السيارات على تقليل:","o":["الدفع المؤثر","زمن تأثير القوة","القوة المؤثرة"],"a":2,"h":"الوسادة تُطيل زمن التوقف، والدفع ثابت.","s":"تقلل القوة المؤثرة بزيادة زمن التأثير."},{"c":3,"l":0,"t":0,"q":"التصادم الذي تزداد فيه الطاقة الحركية بعد التصادم عنها قبله:","o":["التصادم فوق المرن","التصادم المرن","التصادم عديم المرونة"],"a":0,"h":"«فوق» تعني أكثر.","s":"التصادم فوق المرن."},{"c":3,"l":0,"t":0,"q":"زخم أي نظام مغلق ومعزول لا يتغير. هذا نص:","o":["قانون حفظ الزخم","نظرية الدفع – الزخم","قانون نيوتن الأول","قانون حفظ الطاقة"],"a":0,"h":"كلمة «لا يتغير» تعني محفوظ.","s":"قانون حفظ الزخم."},{"c":3,"l":0,"t":0,"q":"النظام الذي تكون محصلة القوى الخارجية المؤثرة فيه صفرًا:","o":["النظام المعزول","النظام المغلق","النظام المفتوح","النظام الحراري"],"a":0,"h":"معزول عن تأثير القوى الخارجية.","s":"النظام المعزول."},{"c":3,"l":0,"t":0,"q":"حاصل ضرب متوسط القوة المؤثرة في جسم في زمن تأثيرها:","o":["الدفع","الزخم","القدرة","الشغل"],"a":0,"h":"[F Δt]","s":"الدفع."},{"c":3,"l":0,"t":0,"q":"التصادم الذي تُحفظ فيه الطاقة الحركية يُسمّى التصادم:","o":["الانفجاري","عديم المرونة","المرن","جميع أنواع التصادمات"],"a":2,"h":"الكرات ترتد دون فقد في الطاقة الحركية.","s":"التصادم المرن."},{"c":4,"l":1,"t":0,"q":"أيٌّ مما يأتي يُعدّ من الآلات البسيطة؟","o":["السيارة","الدراجة","البرغي","الطائرة"],"a":2,"h":"الآلات البسيطة: الرافعة، البكرة، العجلة والمحور، المستوى المائل، الإسفين، البرغي.","s":"البرغي."},{"c":4,"l":0,"t":0,"q":"تُعدّ الرافعة والسطح المائل والوتد من الآلات:","o":["البسيطة","المركّبة","البسيطة والمركّبة"],"a":0,"h":"كل منها يتكوّن من جزء واحد.","s":"البسيطة.","f":{"k":"lever"}},{"c":4,"l":1,"t":0,"q":"نقطة الارتكاز في نظام الرافعة في جسم الإنسان هي:","o":["العظام","العضلات","المفاصل المتحركة بين العظام"],"a":2,"h":"العظام هي الذراع، والعضلات تبذل القوة.","s":"المفاصل."},{"c":4,"l":0,"t":0,"q":"قدرة الجسم على إحداث تغيّر في ذاته أو فيما يحيط به:","o":["القدرة","الزخم","الطاقة"],"a":2,"h":"تُقاس بالجول.","s":"الطاقة."},{"c":4,"l":0,"t":0,"q":"وحدة قياس القدرة:","o":["[J]","[W]","[N]","[kg.m/s]"],"a":1,"h":"نسبة إلى العالم جيمس واط.","s":"الواط [W = J/s]."},{"c":4,"l":0,"t":0,"q":"وحدة قياس الشغل:","o":["[J]","[W]","[N]","[kg.m/s]"],"a":0,"h":"[N.m]","s":"الجول [J]."},{"c":4,"l":1,"t":0,"q":"تتناسب الطاقة الحركية لجسم:","o":["عكسيًا مع كتلته","طرديًا مع مربع سرعته","عكسيًا مع مربع سرعته","طرديًا مع مربع كتلته"],"a":1,"h":"[KE = ½ m v²]","s":"طرديًا مع مربع السرعة."},{"c":4,"l":1,"t":0,"q":"عند مضاعفة سرعة جسم فإن طاقته الحركية:","o":["تتضاعف مرتين","تتضاعف أربع مرات","تبقى ثابتة","تتضاعف ثماني مرات"],"a":1,"h":"[(2v)² = 4v²]","s":"تتضاعف أربع مرات."},{"c":4,"l":1,"t":0,"q":"الهدف من استخدام الآلات البسيطة هو:","o":["تقليل الشغل","تقليل الإزاحة","تقليل الذراع","تقليل القوة"],"a":3,"h":"الآلة لا توفر الشغل.","s":"تقليل القوة اللازمة (أو تغيير اتجاهها)."},{"c":4,"l":1,"t":1,"q":"يكون الشغل مساويًا للصفر إذا كانت الزاوية بين القوة والإزاحة [90°].","a":0,"h":"[W = F d cosθ] و [cos90° = 0]","s":"صح."},{"c":4,"l":0,"t":1,"q":"يُقاس الشغل بوحدة [N.m] وهي تكافئ وحدة الجول.","a":0,"h":"[W = F d]","s":"صح."},{"c":4,"l":1,"t":1,"q":"الشغل بيانيًا يساوي المساحة تحت منحنى (القوة – الزمن).","a":1,"h":"المساحة تحت (القوة – الزمن) تعطي كمية أخرى.","s":"خطأ: الشغل = المساحة تحت (القوة – الإزاحة)، أما (القوة – الزمن) فتعطي الدفع."},{"c":4,"l":0,"t":1,"q":"الحصان الميكانيكي يساوي [746 W].","a":0,"h":"وحدة قدرة قديمة.","s":"صح."},{"c":4,"l":1,"t":1,"q":"في الآلة الحقيقية يكون الشغل المبذول دائمًا أصغر من الشغل الناتج.","a":1,"h":"جزء من الشغل يضيع بالاحتكاك.","s":"خطأ: الشغل الناتج أصغر من المبذول."},{"c":4,"l":0,"t":1,"q":"الكفاءة هي نسبة الشغل الناتج إلى الشغل المبذول.","a":0,"h":"[e = W_o / Wᵢ × 100]","s":"صح."},{"c":5,"l":0,"t":0,"q":"الطاقة المختزنة في الجسم والناتجة عن قوة الجاذبية بين الأرض والجسم:","o":["طاقة وضع الجاذبية الأرضية","الطاقة الميكانيكية","طاقة الوضع المرونية","الطاقة الحركية"],"a":0,"h":"ترتبط بموقع الجسم.","s":"طاقة وضع الجاذبية الأرضية [PE = m g h]."},{"c":5,"l":1,"t":0,"q":"من العوامل المؤثرة في طاقة وضع الجاذبية الأرضية للجسم:","o":["سرعة الجسم","ارتفاع الجسم عن مستوى الإسناد","الزمن","شكل الجسم"],"a":1,"h":"انظر إلى رموز [PE = m g h].","s":"الكتلة وتسارع الجاذبية والارتفاع."},{"c":5,"l":0,"t":1,"q":"تُحسب الطاقة السكونية للجسم من العلاقة [E = m c²].","a":0,"h":"علاقة أينشتاين.","s":"صح: [E₀ = m c²]."},{"c":5,"l":1,"t":1,"q":"عندما يمر البندول عند أدنى نقطة في مساره تكون طاقة وضع الجاذبية أكبر ما يمكن.","a":1,"h":"عند أدنى نقطة يكون الارتفاع أقل ما يمكن.","s":"خطأ: تكون طاقة الوضع أقل ما يمكن والحركية أكبر ما يمكن.","f":{"k":"pend"}},{"c":5,"l":1,"t":1,"q":"عند سقوط جسم من أعلى إلى أسفل تتحول طاقة الوضع تدريجيًا إلى طاقة حركية.","a":0,"h":"الارتفاع يقل والسرعة تزداد.","s":"صح."},{"c":5,"l":1,"t":1,"q":"في التصادم عديم المرونة تكون الطاقة الحركية قبل التصادم مساوية لها بعد التصادم.","a":1,"h":"هذا وصف التصادم المرن.","s":"خطأ: تقل الطاقة الحركية بعد التصادم عديم المرونة."},{"c":5,"l":0,"t":1,"q":"الطاقة الميكانيكية هي مجموع الطاقة الحركية وطاقة وضع الجاذبية للنظام.","a":0,"h":"[ME = KE + PE]","s":"صح."},{"c":6,"l":0,"t":0,"q":"جهاز (أداة) يحوّل الطاقة الحرارية إلى شغل ميكانيكي:","o":["المسعّر","الجول ميتر","المحرك الحراري","الرافعة الهيدروليكية"],"a":2,"h":"يوجد في السيارات ويعمل بحرق الوقود.","s":"المحرك الحراري."},{"c":6,"l":0,"t":0,"q":"طريقة انتقال الطاقة الحرارية بواسطة الموجات الكهرومغناطيسية:","o":["التوصيل","الحمل","التلامس","الإشعاع"],"a":3,"h":"هكذا تصلنا حرارة الشمس عبر الفراغ.","s":"الإشعاع."},{"c":6,"l":1,"t":1,"q":"تتدفق الحرارة تلقائيًا من الجسم الأقل في درجة الحرارة إلى الجسم الأعلى في درجة الحرارة.","a":1,"h":"فكّر في كوب شاي ساخن يُترك في الغرفة.","s":"خطأ: تتدفق من الأسخن إلى الأبرد."},{"c":6,"l":1,"t":1,"q":"إذا بذل النظام شغلًا على المحيط الخارجي فإن طاقة النظام تزداد.","a":1,"h":"[ΔU = Q − W]","s":"خطأ: تنقص طاقة النظام."},{"c":6,"l":1,"t":1,"q":"يُستخدم الماء في تبريد المحركات لأن حرارته النوعية عالية.","a":0,"h":"يمتص طاقة كبيرة مع ارتفاع قليل في درجة حرارته.","s":"صح."}];
+const buildBank = () => STATIC.concat(EXTRA, GEN.flatMap(g => [g(0), g(1)]));
+let Q = buildBank();
+const CH = ['الجاذبية','الحركة الدورانية','الزخم وحفظه','الشغل والطاقة والآلات البسيطة','الطاقة وحفظها','الطاقة الحرارية'];
+const LV = ['تذكر','فهم','تطبيق','تحليل'];
+const TY = ['اختيار من متعدد','صواب وخطأ','مسائل حسابية','إدخال الناتج','توصيل','اختيار أكثر من إجابة'];
+const TFO = ['صح','خطأ'];
+const LAWS = [
+ [1,'F = G m₁ m₂ / r²','قانون الجذب الكوني','F قوة الجاذبية (N)، m الكتلة (kg)، r البعد بين المركزين (m)، G = 6.67 × 10⁻¹¹ N.m²/kg²'],
+ [1,'(Tₐ / T_b)² = (rₐ / r_b)³','قانون كبلر الثالث','T الزمن الدوري، r متوسط البعد عن الشمس'],
+ [1,'T = 2π √( r³ / G mₛ )','الزمن الدوري لكوكب أو قمر','mₛ كتلة الجسم المركزي (الشمس)'],
+ [2,'2π rad = 360° = دورة','الدورة الكاملة بالراديان','π rad = نصف دورة'],
+ [2,'θ = d / r','الإزاحة الزاوية','d المسافة على الحافة، r نصف القطر، θ بالراديان (rad)'],
+ [2,'ω = Δθ / Δt','السرعة الزاوية','بوحدة rad/s'],
+ [2,'v = r ω','السرعة الخطية لنقطة على الحافة','v (m/s)، r (m)، ω (rad/s)'],
+ [2,'α = Δω / Δt','التسارع الزاوي','بوحدة rad/s²، ويكون سالبًا إذا قلّت ω'],
+ [2,'τ = F r sinθ','العزم','τ (N.m)، r sinθ ذراع القوة، θ الزاوية بين القوة والذراع'],
+ [3,'p = m v','الزخم','p (kg.m/s)، اتجاهه اتجاه السرعة'],
+ [3,'I = F Δt = Δp','نظرية الدفع – الزخم','I الدفع (N.s)، Δp = m(v_f − vᵢ)'],
+ [3,'F = Δp / Δt','متوسط القوة','من نظرية الدفع – الزخم'],
+ [3,'m₁v₁ᵢ + m₂v₂ᵢ = m₁v₁f + m₂v₂f','حفظ الزخم','في النظام المغلق المعزول'],
+ [4,'W = F d cosθ','الشغل','W (J = N.m)، يساوي المساحة تحت منحنى (القوة – الإزاحة)'],
+ [4,'KE = ½ m v²','الطاقة الحركية','KE (J)، تتناسب طرديًا مع مربع السرعة'],
+ [4,'P = W / t','القدرة','P (W = J/s)، 1 hp = 746 W'],
+ [4,'MA = F_r / F_e ، IMA = d_e / d_r','الفائدة الميكانيكية والمثالية','F_r قوة المقاومة، F_e القوة المبذولة، d الإزاحة'],
+ [4,'e = (MA / IMA) × 100','الكفاءة','MA الفائدة الميكانيكية، IMA المثالية؛ أو e = (W₀ / Wᵢ) × 100'],
+ [5,'PE = m g h','طاقة وضع الجاذبية الأرضية','h الارتفاع عن مستوى الإسناد، g = 9.8 m/s²'],
+ [5,'ME = KE + PE','الطاقة الميكانيكية','تبقى ثابتة في غياب الاحتكاك'],
+ [5,'E₀ = m c²','الطاقة السكونية','c سرعة الضوء'],
+ [6,'T_K = T_C + 273','التحويل إلى كلفن','K بلا علامة درجة'],
+ [6,'Q = m c ΔT','كمية الحرارة','c الحرارة النوعية (J/kg.K)، ΔT = T_f − Tᵢ'],
+ [6,'ΔU = Q − W','القانون الأول للديناميكا الحرارية','W الشغل الذي يبذله النظام'],
+];
+
+// ---------- figures (SVG) ----------
+const A = '#12a594', T = '#8a2246';
+const tx = (x, y, s, o = {}) => `<text x="${x}" y="${y}" font-size="${o.s || 15}" font-weight="${o.w || 700}" fill="${o.c || 'currentColor'}" text-anchor="${o.a || 'middle'}" direction="${/[\u0600-\u06FF]/.test(s) ? 'rtl' : 'ltr'}">${esc(s)}</text>`;
+const ar = (x1, y1, x2, y2, c = A, w = 4) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" marker-end="url(#h${c === A ? 'a' : 't'})"/>`;
+const dim = (x1, y1, x2, y2) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="currentColor" stroke-width="1.5" marker-start="url(#hd)" marker-end="url(#hd)"/>`;
+const svg = (b, h = 190) => `<svg class="fig" viewBox="0 0 360 ${h}" role="img" aria-label="شكل توضيحي للسؤال" style="color:var(--ink)"><defs>
+ <marker id="ha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="${A}"/></marker>
+ <marker id="ht" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="${T}"/></marker>
+ <marker id="hd" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>${b}</svg>`;
+const ground = y => `<line x1="10" y1="${y}" x2="350" y2="${y}" stroke="currentColor" stroke-width="2"/>`;
+const DRAW = {
+ orbit: f => svg(`<ellipse cx="180" cy="95" rx="150" ry="70" fill="none" stroke="currentColor" stroke-dasharray="5 5"/>
+  ${f.sweep ? `<path d="M75 95 L30 95 A150 70 0 0 1 40 70Z" fill="${A}" opacity=".45"/><path d="M75 95 L250 34 A150 70 0 0 1 300 50Z" fill="${T}" opacity=".45"/>` : ''}
+  <circle cx="75" cy="95" r="20" fill="${A}"/>${tx(75, 135, 'الشمس', { s: 13 })}<circle cx="300" cy="50" r="9" fill="${T}"/>${tx(318, 38, 'كوكب', { s: 13 })}
+  ${f.sweep ? tx(40, 60, 'قريب: أسرع', { s: 12, c: A }) + tx(270, 80, 'بعيد: أبطأ', { s: 12, c: T }) : ''}`),
+ spheres: f => svg(`<circle cx="80" cy="90" r="38" fill="${T}" opacity=".85"/><circle cx="280" cy="90" r="30" fill="${A}" opacity=".85"/>
+  ${tx(80, 96, f.m1, { c: '#fff' })}${tx(280, 96, f.m2, { c: '#fff' })}<circle cx="80" cy="90" r="3" fill="#fff"/><circle cx="280" cy="90" r="3" fill="#fff"/>
+  ${dim(80, 160, 280, 160)}${tx(180, 152, 'r = ' + f.r)}`),
+ wrench: f => { const d = (f.a || 90) * Math.PI / 180, x = 260, y = 120, L = 80, ex = x + L * Math.cos(d), ey = y - L * Math.sin(d);
+  return svg(`<polygon points="40,105 60,95 80,105 80,135 60,145 40,135" fill="${T}"/>${tx(60, 125, 'O', { c: '#fff', s: 13 })}
+  <rect x="78" y="112" width="${x - 70}" height="16" rx="8" fill="currentColor" opacity=".7"/>
+  <line x1="${x}" y1="${y}" x2="${x + 70}" y2="${y}" stroke="currentColor" stroke-dasharray="4 4"/>
+  ${ar(x, y, ex, ey)}${tx(Math.min(ex + 6, 320), ey - 8, f.F === 'F' ? 'F' : (f.F === 'F' ? 'F' : 'F = ' + f.F), { c: A })}
+  ${tx(x + 40, y - 8 - (d < 1.2 ? 0 : 20), (f.a || 90) + '°', { s: 13 })}
+  ${dim(60, 160, x, 160)}${tx(160, 182, f.r === 'r' ? 'r' : 'r = ' + f.r)}`); },
+ wheel: f => svg(`<circle cx="130" cy="95" r="70" fill="${f.disc ? T : 'none'}" fill-opacity="${f.disc ? .25 : 0}" stroke="currentColor" stroke-width="${f.disc ? 3 : 8}"/>
+  ${f.disc ? '' : [0, 45, 90, 135].map(d => `<line x1="${130 + 70 * Math.cos(d * Math.PI / 180)}" y1="${95 + 70 * Math.sin(d * Math.PI / 180)}" x2="${130 - 70 * Math.cos(d * Math.PI / 180)}" y2="${95 - 70 * Math.sin(d * Math.PI / 180)}" stroke="currentColor" stroke-width="2"/>`).join('')}
+  <circle cx="130" cy="95" r="7" fill="${A}"/>
+  <path d="${f.ccw ? 'M215 120 A88 88 0 0 0 190 30' : 'M190 30 A88 88 0 0 1 215 120'}" fill="none" stroke="${A}" stroke-width="4" marker-end="url(#ha)"/>
+  ${f.r ? `<line x1="130" y1="95" x2="200" y2="95" stroke="${T}" stroke-width="3"/>${tx(165, 88, 'r = ' + f.r, { s: 13, c: T })}` : ''}
+  ${tx(290, 100, f.lab || 'ω', { c: A, s: 16 })}${f.ccw ? tx(290, 125, 'عكس عقارب الساعة', { s: 12, c: 'currentColor' }) : ''}`),
+ fan: f => svg(`${[0, 120, 240].map(d => `<ellipse cx="110" cy="60" rx="14" ry="45" fill="${T}" opacity=".8" transform="rotate(${d} 110 95)"/>`).join('')}<circle cx="110" cy="95" r="10" fill="${A}"/>
+  <path d="M180 50 A80 80 0 0 1 180 140" fill="none" stroke="${A}" stroke-width="4" marker-end="url(#ha)"/>
+  ${tx(275, 60, 'ωᵢ = ' + f.a)}${tx(275, 100, 'ω_f = ' + f.b, { c: A })}${tx(275, 140, 'Δt = ' + f.t)}`),
+ earth: f => svg(`<circle cx="140" cy="95" r="62" fill="${T}" opacity=".75"/><path d="M90 60 q30 20 20 50 q-10 20 20 35" fill="none" stroke="#fff" stroke-width="3" opacity=".7"/>
+  <line x1="140" y1="18" x2="140" y2="172" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M200 70 A70 25 0 0 1 200 120" fill="none" stroke="${A}" stroke-width="4" marker-end="url(#ha)"/>${tx(295, 80, 'Δt = ' + f.h, { c: A })}${tx(295, 130, '24 h = 2π rad', { s: 13 })}`),
+ clock: f => { const deg = { 'π/2': 90, 'π': 180, '3π/2': 270, '2π': 360 }[f.ang || (f.sec ? 'π' : 'π/2')], r = 50, rad = deg * Math.PI / 180, ex = 130 + r * Math.sin(rad), ey = 95 - r * Math.cos(rad);
+  return svg(`<circle cx="130" cy="95" r="66" fill="none" stroke="currentColor" stroke-width="4"/>
+  ${Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6; return `<line x1="${130 + 58 * Math.sin(a)}" y1="${95 - 58 * Math.cos(a)}" x2="${130 + 64 * Math.sin(a)}" y2="${95 - 64 * Math.cos(a)}" stroke="currentColor" stroke-width="2"/>`; }).join('')}
+  ${deg >= 360 ? `<circle cx="130" cy="95" r="${r}" fill="${A}" opacity=".35"/>` : `<path d="M130 95 L130 45 A${r} ${r} 0 ${deg > 180 ? 1 : 0} 1 ${ex.toFixed(1)} ${ey.toFixed(1)}Z" fill="${A}" opacity=".35"/>`}
+  <line x1="130" y1="95" x2="130" y2="36" stroke="currentColor" stroke-width="3"/><line x1="130" y1="95" x2="${(130 + 58 * Math.sin(rad)).toFixed(1)}" y2="${(95 - 58 * Math.cos(rad)).toFixed(1)}" stroke="${A}" stroke-width="3"/>
+  ${tx(285, 95, f.sec ? 'عقرب الثواني' : 'عقرب الدقائق', { s: 14 })}${tx(285, 122, 'Δθ = ' + (f.ang || (f.sec ? 'π' : 'π/2')) + ' rad', { c: A })}`); },
+ arc: f => svg(`${ground(150)}<circle cx="70" cy="110" r="40" fill="none" stroke="currentColor" stroke-dasharray="5 5"/><circle cx="280" cy="110" r="40" fill="${T}" opacity=".8"/>
+  <line x1="280" y1="110" x2="280" y2="70" stroke="#fff" stroke-width="3"/>${tx(296, 98, 'r', { c: '#fff' })}
+  ${ar(110, 60, 230, 60)}${tx(170, 50, 'تدحرجت', { s: 12 })}${dim(70, 172, 280, 172)}${tx(175, 168, 'd = ' + f.d, { s: 14 })}${tx(280, 40, 'r = ' + f.r, { c: T })}`),
+ move: f => { const body = f.obj === 'ball' ? `<circle cx="120" cy="115" r="32" fill="${A}"/><path d="M95 105 q25 -20 50 0 M92 125 q28 18 56 0" stroke="#fff" stroke-width="2" fill="none"/>`
+  : f.obj === 'bike' ? `<circle cx="80" cy="125" r="25" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="170" cy="125" r="25" fill="none" stroke="currentColor" stroke-width="4"/><path d="M80 125 L115 85 L170 125 M115 85 L150 85 L170 125 M110 78 h18 M150 85 l6 -14" stroke="${T}" stroke-width="5" fill="none"/>`
+  : f.obj === 'run' ? `<circle cx="125" cy="45" r="13" fill="${T}"/><path d="M125 58 L118 105 L95 145 M118 105 L140 125 L150 150 M122 70 L95 90 M122 70 L150 85" stroke="${T}" stroke-width="7" fill="none" stroke-linecap="round"/>`
+  : `<rect x="60" y="75" width="120" height="55" rx="10" fill="${T}"/><circle cx="85" cy="140" r="12" fill="currentColor"/><circle cx="155" cy="140" r="12" fill="currentColor"/>`;
+  return svg(`${ground(152)}${body}${tx(120, ['run','bike'].includes(f.obj) ? 178 : 108, f.m, { c: ['run','bike'].includes(f.obj) ? 'currentColor' : '#fff' })}${ar(205, 100, 320, 100)}${tx(262, 88, 'v = ' + f.v, { c: A })}`); },
+ carts: f => svg(`${ground(150)}<rect x="30" y="85" width="110" height="50" rx="8" fill="${T}"/><circle cx="55" cy="142" r="9" fill="currentColor"/><circle cx="115" cy="142" r="9" fill="currentColor"/>${tx(85, 116, f.m1, { c: '#fff', s: 13 })}
+  <rect x="215" y="85" width="110" height="50" rx="8" fill="${A}"/><circle cx="240" cy="142" r="9" fill="currentColor"/><circle cx="300" cy="142" r="9" fill="currentColor"/>${tx(270, 116, f.m2, { c: '#fff', s: 13 })}
+  ${ar(60, 60, 150, 60)}${tx(105, 48, 'v = ' + f.v1, { c: A })}${tx(270, 60, 'v = 0 (ساكنة)', { s: 13 })}`),
+ hit: f => svg(`${f.puck ? `<ellipse cx="200" cy="120" rx="34" ry="12" fill="currentColor"/><path d="M40 40 L130 120 L165 120" stroke="${T}" stroke-width="9" fill="none" stroke-linecap="round"/>` : `<circle cx="200" cy="105" r="26" fill="#c6d94a" stroke="currentColor"/><ellipse cx="120" cy="80" rx="26" ry="40" fill="none" stroke="${T}" stroke-width="6" transform="rotate(-25 120 80)"/><line x1="105" y1="115" x2="60" y2="170" stroke="${T}" stroke-width="8"/>`}
+  ${ar(235, f.puck ? 120 : 105, 330, f.puck ? 120 : 105)}${tx(285, f.puck ? 108 : 92, 'F = ' + f.F, { c: A })}${tx(285, f.puck ? 150 : 140, 'Δt = ' + f.t)}`),
+ bullet: f => svg(`<rect x="150" y="50" width="70" height="95" rx="22" fill="#d9c7a3" stroke="currentColor"/>${tx(185, 103, f.M, { s: 13, c: '#2a1606' })}
+  <path d="M30 95 h26 l10 5 l-10 5 h-26z" fill="currentColor"/>${ar(72, 100, 140, 100)}${tx(95, 82, f.vi, { c: A, s: 13 })}${tx(45, 128, f.m, { s: 13 })}
+  <path d="M245 95 h26 l10 5 l-10 5 h-26z" fill="currentColor"/>${ar(286, 100, 345, 100)}${tx(310, 82, f.vf, { c: A, s: 13 })}${tx(185, 172, 'سطح أملس', { s: 12 })}${ground(146)}`),
+ graph: f => { const ax = `<line x1="50" y1="160" x2="330" y2="160" stroke="currentColor" stroke-width="2" marker-end="url(#hd)"/><line x1="50" y1="160" x2="50" y2="20" stroke="currentColor" stroke-width="2" marker-end="url(#hd)"/>${tx(330, 180, f.x, { s: 13 })}${tx(52, 14, f.y, { s: 13 })}`;
+  const sh = f.shape === 'tri' ? `<path d="M50 160 L270 70 L270 160Z" fill="${A}" opacity=".35" stroke="${A}" stroke-width="3"/><line x1="50" y1="70" x2="270" y2="70" stroke="currentColor" stroke-dasharray="4 4"/>${tx(270, 182, f.X, { s: 13 })}${tx(36, 75, f.Y, { s: 13 })}${tx(200, 140, 'W = ?', { c: A })}` : f.shape === 'rect' ? `<rect x="50" y="70" width="220" height="90" fill="${A}" opacity=".35" stroke="${A}" stroke-width="3"/>${tx(285, 182, f.X, { s: 13 })}${tx(36, 75, f.Y, { s: 13 })}${tx(160, 120, 'W = ?', { c: A })}`
+  : `<path d="M50 160 C110 30 200 30 280 160Z" fill="${T}" opacity=".35" stroke="${T}" stroke-width="3"/>${tx(165, 120, 'المساحة = ?', { c: T, s: 14 })}`;
+  return svg(ax + sh); },
+ lift: f => svg(`<rect x="60" y="14" width="80" height="26" rx="6" fill="${T}"/>${tx(100, 32, 'محرك', { c: '#fff', s: 13 })}<line x1="100" y1="40" x2="100" y2="112" stroke="currentColor" stroke-width="2"/>
+  <rect x="72" y="112" width="56" height="44" fill="${A}"/>${tx(100, 139, f.w, { s: 13, c: '#2a1606' })}${ground(160)}
+  ${dim(180, 40, 180, 156)}${tx(230, 102, 'h = ' + f.h)}${ar(100, 106, 100, 60, T, 3)}${tx(290, 60, 't = ' + f.t, { c: A })}`),
+ lever: f => svg(`<polygon points="150,150 130,180 170,180" fill="${T}"/><line x1="30" y1="148" x2="330" y2="148" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+  <rect x="40" y="110" width="40" height="36" fill="${A}"/>${tx(60, 100, 'الحمل', { s: 12 })}${ar(300, 70, 300, 140)}${tx(300, 60, 'القوة', { s: 12, c: A })}${tx(150, 130, 'نقطة الارتكاز', { s: 11 })}`),
+ push: f => svg(`${ground(150)}<rect x="130" y="90" width="80" height="60" fill="${A}"/><circle cx="85" cy="70" r="12" fill="${T}"/><path d="M85 82 L85 115 L70 150 M85 115 L100 150 M85 92 L130 110" stroke="${T}" stroke-width="7" fill="none" stroke-linecap="round"/>
+  ${ar(215, 120, 300, 120)}${tx(262, 108, 'F = ' + f.F, { c: A })}${dim(130, 172, 330, 172)}${tx(230, 168, 'd = ' + f.d, { s: 14 })}`),
+ cliff: f => svg(`${ground(170)}${f.house ? `<rect x="70" y="40" width="100" height="130" fill="${T}" opacity=".8"/><polygon points="60,40 120,10 180,40" fill="${T}"/>${[60, 95, 130].map(y => `<rect x="85" y="${y}" width="22" height="18" fill="#fff" opacity=".8"/>`).join('')}`
+  : f.shelf ? `<rect x="70" y="80" width="110" height="10" fill="${T}"/><line x1="80" y1="90" x2="80" y2="170" stroke="${T}" stroke-width="5"/><line x1="170" y1="90" x2="170" y2="170" stroke="${T}" stroke-width="5"/>`
+  : `<path d="M40 170 L40 50 Q70 40 110 46 L180 50 L180 170Z" fill="#b07a4a" opacity=".8"/>`}
+  <rect x="${f.house ? 140 : 110}" y="${f.house ? 16 : f.shelf ? 56 : 24}" width="30" height="24" rx="4" fill="${A}"/>${tx(f.house ? 155 : 125, f.house ? 8 : f.shelf ? 50 : 18, f.m, { s: 13 })}
+  ${dim(220, f.house ? 40 : f.shelf ? 80 : 46, 220, 170)}${tx(275, 110, 'h = ' + f.h)}`),
+ bars: f => { const me = f.ke + f.pe, k = 130 / me, b = (x, v, c, l, q) => `<rect x="${x}" y="${165 - v * k}" width="60" height="${v * k}" rx="6" fill="${c}"/>${tx(x + 30, 160 - v * k, q ? '?' : v + ' J', { s: 14 })}${tx(x + 30, 184, l, { s: 13 })}`;
+  return svg(b(50, f.ke, T, 'KE', 0) + b(150, f.pe, A, 'PE', f.ask === 'pe') + b(250, me, '#7a8f93', 'ME', f.ask === 'me') + tx(120, 90, '+', { s: 22 }) + tx(220, 90, '=', { s: 22 }), 192); },
+ pend: f => svg(`<line x1="100" y1="10" x2="260" y2="10" stroke="currentColor" stroke-width="4"/><line x1="180" y1="10" x2="180" y2="150" stroke="currentColor" stroke-dasharray="4 4"/>
+  <line x1="180" y1="10" x2="110" y2="125" stroke="currentColor" stroke-width="2"/><circle cx="110" cy="125" r="14" fill="${T}"/><circle cx="180" cy="150" r="14" fill="${A}"/>
+  <path d="M110 125 Q180 175 250 125" fill="none" stroke="currentColor" stroke-dasharray="4 4"/>${tx(180, 182, 'أدنى نقطة', { s: 13, c: A })}${tx(80, 150, 'أعلى نقطة', { s: 12 })}`),
+ thermo: f => { const th = (x, l, v) => `<rect x="${x}" y="20" width="22" height="120" rx="11" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="${x + 11}" cy="150" r="18" fill="#d9483b"/><rect x="${x + 6}" y="70" width="10" height="75" fill="#d9483b"/>${tx(x + 11, 186, l, { s: 13 })}${tx(x + 60, 75, v, { c: A, s: 16 })}`;
+  return svg(th(70, '°C', f.c) + th(220, 'K', f.kv), 192); },
+ heat: f => svg(`${f.water ? `<path d="M90 60 L270 60 L255 120 L105 120Z" fill="${T}" opacity=".5" stroke="currentColor" stroke-width="3"/>${tx(180, 95, f.m + ' (ماء)', { s: 13 })}` : `<ellipse cx="180" cy="95" rx="95" ry="22" fill="#55605f"/><line x1="275" y1="95" x2="345" y2="80" stroke="#55605f" stroke-width="10" stroke-linecap="round"/>${tx(180, 100, f.m, { c: '#fff', s: 13 })}`}
+  ${[140, 180, 220].map(x => `<path d="M${x} 170 q-14 -20 0 -40 q14 20 0 40" fill="${A}"/>`).join('')}${tx(60, 40, 'Tᵢ = ' + f.a)}${tx(300, 40, 'T_f = ' + f.b, { c: A })}`),
+};
+const figure = (f, small) => !f ? '' : f.img ? `<img class="fig" src="${IMG[f.img]}" alt="شكل السؤال"${small ? ' style="max-width:260px"' : ''}>` : (DRAW[f.k] ? DRAW[f.k](f) : '');
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const plain = s => String(s).replace(/[\[\]]/g, '');
+const fx = s => esc(s).replace(/\[([^\]]+)\]/g, '<span class="m">$1</span>');
+const $ = id => document.getElementById(id);
+const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)) } catch (e) { return null } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)) } catch (e) { } } };
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const AR = ['أ', 'ب', 'ج', 'د'];
+const opts = q => q.t === 1 ? TFO : q.o || [];
+
+// ---------- login ----------
+const cl = $('cl'), nm = $('nm');
+for (let i = 1; i <= 7; i++) cl.insertAdjacentHTML('beforeend', `<option value="${i}">ثاني ثانوي ${i}</option>`);
+const COUNTS = [10, 20, 30, 40, 60];
+let count = 20, chosen = new Set([1, 2, 3, 4, 5, 6]);
+const renderChips = () => {
+  const avail = Q.filter(q => chosen.has(q.c)).length;
+  $('cnt').innerHTML = COUNTS.map(n => `<button type="button" data-n="${n}" aria-pressed="${n === count}">${n} سؤالًا</button>`).join('');
+  $('chs').innerHTML = CH.map((c, i) => `<button type="button" data-c="${i + 1}" aria-pressed="${chosen.has(i + 1)}">${i + 1} ${c}</button>`).join('');
+  $('er').textContent = avail < count ? `الفصول المختارة فيها ${avail} سؤالًا، وستتدرب عليها كلها.` : '';
+};
+const saved = store.get('phy2-jish-user');
+if (saved) { cl.value = saved.c || ''; nm.value = saved.n || ''; }
+renderChips();
+try { $('stq').textContent = buildBank().length; } catch (e) { }
+$('cnt').onclick = e => { const b = e.target.closest('button'); if (b) { count = +b.dataset.n; renderChips(); } };
+$('chs').onclick = e => { const b = e.target.closest('button'); if (!b) return; const c = +b.dataset.c; if (chosen.has(c)) { if (chosen.size > 1) chosen.delete(c); } else chosen.add(c); renderChips(); };
+
+const show = id => { ['login', 'laws', 'quiz', 'res'].forEach(s => $(s).classList.toggle('hide', s !== id)); window.scrollTo(0, 0); };
+const valid = () => {
+  if (!cl.value) { $('er').textContent = 'اختر فصلك.'; cl.focus(); return false; }
+  if (nm.value.trim().length < 3) { $('er').textContent = 'اكتب اسمك.'; nm.focus(); return false; }
+  store.set('phy2-jish-user', { c: cl.value, n: nm.value.trim() }); return true;
+};
+const begin = () => { Q = buildBank(); start(shuffle(Q.filter(q => chosen.has(q.c))).slice(0, count)); };
+$('f').onsubmit = e => { e.preventDefault(); if (valid()) begin(); };
+$('lawsbtn').onclick = () => {
+  $('lawlist').innerHTML = [1, 2, 3, 4, 5, 6].map(c => `<h3 class="lc"><span>${c}</span>${CH[c - 1]}</h3><div class="lg">${LAWS.filter(l => l[0] === c).map(l => `<div class="law"><div class="eq">${esc(l[1])}</div><b>${esc(l[2])}</b><small>${esc(l[3])}</small></div>`).join('')}</div>`).join('');
+  show('laws');
+};
+$('back').onclick = () => show('login');
+$('go').onclick = () => { if (valid()) begin(); else show('login'); };
+
+// ---------- quiz ----------
+let S = null, timer = null;
+const start = pool => {
+  S = { name: nm.value.trim(), cls: 'ثاني ثانوي ' + cl.value, items: pool.map(q => ({ q, ord: q.t === 1 ? [0, 1] : q.t === 3 ? [] : q.t === 4 ? shuffle(q.L.map((_, i) => i)) : shuffle(q.o.map((_, i) => i)), pick: q.t === 4 ? q.L.map(() => null) : q.t === 5 ? [] : null, hint: false })), i: 0, t0: Date.now() };
+  show('quiz'); clearInterval(timer); timer = setInterval(tick, 1000); tick(); draw();
+};
+const mmss = ms => { const s = Math.floor(ms / 1000); return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
+const tick = () => { if (S) $('tm').textContent = mmss(Date.now() - S.t0); };
+const done = it => it.q.t === 4 ? it.pick.some(x => x !== null) : it.q.t === 5 ? it.pick.length > 0 : it.pick !== null && it.pick !== '';
+const body = it => { const q = it.q, O = opts(q);
+  if (q.t === 3) return `<div class="note">اكتب الناتج رقمًا فقط.</div><div class="num"><input id="ni" inputmode="decimal" autocomplete="off" aria-label="الناتج" value="${esc(it.pick ?? '')}"><span class="m">${esc(q.u)}</span></div>`;
+  if (q.t === 4) return `<div class="note">اختر لكل عنصر ما يناسبه.</div><div class="mt">${q.L.map((l, i) => `<div><b>${fx(l)}</b><select data-i="${i}" aria-label="${esc(plain(l))}"><option value="">اختر</option>${it.ord.map(j => `<option value="${j}" ${it.pick[i] === j ? 'selected' : ''}>${esc(plain(q.Rr[j]))}</option>`).join('')}</select></div>`).join('')}</div>`;
+  if (q.t === 5) return `<div class="note">قد تكون أكثر من إجابة صحيحة. اختر كل ما ينطبق.</div><div class="ops">${it.ord.map(o => `<button class="op" role="checkbox" data-m="${o}" aria-checked="${it.pick.includes(o)}"><b></b><span>${fx(O[o])}</span></button>`).join('')}</div>`;
+  return `<div class="ops" role="radiogroup">${it.ord.map((o, k) => `<button class="op" role="radio" data-o="${o}" aria-checked="${it.pick === o}"><b>${q.t === 1 ? (o === 0 ? '✓' : '✗') : AR[k]}</b><span>${fx(O[o])}</span></button>`).join('')}</div>`; };
+const toNum = s => +String(s).replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[٫,]/g, '.').replace(/[^\d.\-]/g, '');
+const right = it => { const q = it.q;
+  if (q.t === 3) { if (it.pick === null || String(it.pick).trim() === '') return false; const v = toNum(it.pick); return Math.abs(v - q.n) <= Math.max(Math.abs(q.n) * (q.tol || .02), 1e-9); }
+  if (q.t === 4) return it.pick.every((x, i) => x === i);
+  if (q.t === 5) return it.pick.length === q.ans.length && q.ans.every(a => it.pick.includes(a));
+  return it.pick === q.a; };
+const draw = () => {
+  const it = S.items[S.i], q = it.q, n = S.items.length, O = opts(q);
+  $('who').innerHTML = `${esc(S.name)} <small>– ${esc(S.cls)}</small>`;
+  $('pb').style.width = (S.items.filter(done).length / n * 100) + '%';
+  $('qc').innerHTML = `
+    <div class="tags"><span class="tag">سؤال ${S.i + 1} من ${n}</span><span class="tag">الفصل ${q.c}: ${CH[q.c - 1]}</span><span class="tag">${TY[q.t]}</span></div>
+    <div class="qt">${fx(q.q)}</div>${figure(q.f)}
+    ${body(it)}
+    ${it.hint ? `<div class="hint"><b>تلميح: </b>${fx(q.h)}</div>` : ''}`;
+  $('pv').disabled = S.i === 0;
+  $('nx').textContent = S.i === n - 1 ? 'إنهاء ورؤية النتيجة' : 'التالي';
+  $('hn').disabled = it.hint; $('hn').textContent = it.hint ? 'تم عرض التلميح' : 'تلميح';
+  $('dots').innerHTML = S.items.map((x, k) => `<button class="${done(x) ? 'a' : ''} ${k === S.i ? 'c' : ''}" data-k="${k}" aria-label="السؤال ${k + 1}">${k + 1}</button>`).join('');
+};
+$('qc').onclick = e => { const b = e.target.closest('.op'); if (!b) return; const it = S.items[S.i];
+  if (b.dataset.m !== undefined) { const m = +b.dataset.m; it.pick = it.pick.includes(m) ? it.pick.filter(x => x !== m) : [...it.pick, m]; } else it.pick = +b.dataset.o; draw(); };
+$('qc').oninput = e => { const it = S.items[S.i];
+  if (e.target.id === 'ni') { it.pick = e.target.value; $('pb').style.width = (S.items.filter(done).length / S.items.length * 100) + '%'; $('dots').children[S.i].classList.toggle('a', done(it)); }
+  if (e.target.dataset.i !== undefined) { it.pick[+e.target.dataset.i] = e.target.value === '' ? null : +e.target.value; draw(); } };
+$('pv').onclick = () => { if (S.i > 0) { S.i--; draw(); } };
+$('nx').onclick = () => { if (S.i < S.items.length - 1) { S.i++; draw(); } else ask(); };
+$('hn').onclick = () => { S.items[S.i].hint = true; draw(); };
+$('dots').onclick = e => { const b = e.target.closest('button'); if (b) { S.i = +b.dataset.k; draw(); } };
+$('fin').onclick = () => ask();
+const ask = () => {
+  const left = S.items.filter(x => !done(x)).length;
+  $('mdt').textContent = left ? `بقي ${left} سؤالًا دون إجابة، وستُحسب خطأ. هل تريد إنهاء المراجعة؟` : 'أجبت عن جميع الأسئلة. هل تريد إنهاء المراجعة ورؤية النتيجة؟';
+  $('md').classList.remove('hide'); $('mdy').focus();
+};
+$('mdn').onclick = () => $('md').classList.add('hide');
+$('mdy').onclick = () => { $('md').classList.add('hide'); finish(); };
+document.addEventListener('keydown', e => {
+  if ($('quiz').classList.contains('hide') || !$('md').classList.contains('hide')) return;
+  const k = '1234'.indexOf(e.key), it = S.items[S.i];
+  if (k > -1 && (it.q.t <= 2) && it.ord[k] !== undefined && e.target.tagName !== 'INPUT') { it.pick = it.ord[k]; draw(); }
+});
+
+// ---------- result ----------
+const color = p => p >= 85 ? 'var(--ok)' : p >= 60 ? '#12a594' : 'var(--bad)';
+const grade = p => p >= 90 ? 'ممتاز' : p >= 80 ? 'جيد جدًا' : p >= 65 ? 'جيد' : p >= 50 ? 'مقبول' : 'يحتاج إلى مزيد من التدريب';
+const rows = (title, names, key) => `<div class="grp"><h3>${title}</h3>${names.map((nm2, i) => { const g = S.items.filter(x => key(x.q) === i); if (!g.length) return ''; const c = g.filter(x => right(x)).length, p = Math.round(c / g.length * 100);
+  return `<div class="row"><span>${esc(nm2)} <small style="color:var(--mute)">(${c}/${g.length})</small></span><div class="tr"><i style="width:${p}%;background:${color(p)}"></i></div><em>${p}%</em></div>`; }).join('')}</div>`;
+let lastText = '';
+const finish = () => {
+  clearInterval(timer);
+  const n = S.items.length, c = S.items.filter(x => right(x)).length, p = Math.round(c / n * 100);
+  const hints = S.items.filter(x => x.hint).length, noHint = S.items.filter(x => !x.hint && right(x)).length, el = mmss(Date.now() - S.t0);
+  let dH = '', dG = '';
+  try { dH = new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura-nu-latn', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()); } catch (e) { }
+  try { dG = new Intl.DateTimeFormat('ar-u-nu-latn', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()); } catch (e) { }
+  $('cert').innerHTML = `
+    <header><span>المملكة العربية السعودية – وزارة التعليم<br>مدرسة الجش الثانوية</span><span style="text-align:left">${esc(dH)}<br>${esc(dG)}</span></header>
+    <h2>شهادة إتمام المراجعة</h2>
+    <p class="sub">مادة فيزياء 2 – الصف الثاني الثانوي – الفصل الدراسي الأول 1448هـ</p>
+    <p class="sub" style="margin-top:14px">تشهد المدرسة بأن الطالب</p>
+    <p class="nm">${esc(S.name)}</p>
+    <p class="sub">من فصل ${esc(S.cls)} أتمّ مراجعة ${n} سؤالًا بالنتيجة الآتية</p>
+    <div class="big">
+      <div class="ring" style="background:conic-gradient(${color(p)} ${p}%, var(--chip) 0)"><span>${p}%</span></div>
+      <div><div class="grade" style="color:${color(p)}">التقدير: ${grade(p)}</div>
+        <div class="kp" style="margin-top:10px">
+          <div><b>${c}/${n}</b><small>إجابات صحيحة</small></div>
+          <div><b>${n - c}</b><small>إجابات خاطئة أو متروكة</small></div>
+          <div><b>${hints}</b><small>تلميحات مستخدمة</small></div>
+          <div><b>${noHint}</b><small>صحيحة دون تلميح</small></div>
+          <div><b>${el}</b><small>زمن المراجعة</small></div>
+        </div></div>
+    </div>
+    ${rows('الإنجاز حسب فصول الكتاب', CH, q => q.c - 1)}
+    ${rows('الإنجاز حسب المستوى المعرفي', LV, q => q.l)}
+    ${rows('الإنجاز حسب نوع السؤال', TY, q => q.t)}
+    <div class="sig"><div>معلم المادة<b>عمار المختار</b></div></div>`;
+  $('rev').innerHTML = S.items.map((x, k) => { const q = x.q, ok = right(x), O = opts(q), empty = !done(x);
+    let ans;
+    if (q.t === 3) ans = `<ul><li class="${ok ? 'ok' : empty ? '' : 'no'}">إجابتك: ${empty ? '—' : '<span class="m">' + esc(x.pick) + '</span>'}</li>${ok ? '' : `<li class="ok">الإجابة الصحيحة: <span class="m">${esc(q.n + ' ' + q.u)}</span> ✓</li>`}</ul>`;
+    else if (q.t === 4) ans = `<ul>${q.L.map((l, i) => `<li class="${x.pick[i] === i ? 'ok' : ''}">${fx(l)} ← ${fx(q.Rr[i])}${x.pick[i] !== null && x.pick[i] !== i ? ` <small style="color:var(--bad)">(اخترت: ${esc(plain(q.Rr[x.pick[i]]))})</small>` : ''}</li>`).join('')}</ul>`;
+    else if (q.t === 5) ans = `<ul>${x.ord.map(o => `<li class="${q.ans.includes(o) ? 'ok' : x.pick.includes(o) ? 'no' : ''}">${fx(O[o])}${q.ans.includes(o) ? ' ✓' : ''}${x.pick.includes(o) ? ' <small>(اخترتها)</small>' : ''}</li>`).join('')}</ul>`;
+    else ans = `<ul>${x.ord.map(o => `<li class="${o === q.a ? 'ok' : o === x.pick ? 'no' : ''}">${fx(O[o])}${o === q.a ? ' ✓' : ''}</li>`).join('')}</ul>`;
+    return `<div class="rv"><div class="tags"><span class="tag">${k + 1}</span><span class="tag">الفصل ${q.c}: ${CH[q.c - 1]}</span><span class="tag">${TY[q.t]}</span><span class="st ${ok ? 'ok' : 'no'}">${ok ? 'إجابة صحيحة' : empty ? 'لم تُجب' : 'إجابة خاطئة'}</span>${x.hint ? '<span class="tag">استُخدم تلميح</span>' : ''}</div>
+      <div class="qt">${fx(q.q)}</div>${figure(q.f, 1)}${ans}
+      <div class="sol"><b>الحل: </b>${fx(q.s)}</div></div>`; }).join('');
+  lastText = `شهادة إتمام مراجعة – فيزياء 2 – مدرسة الجش الثانوية\nالطالب: ${S.name} – ${S.cls}\nالنتيجة: ${c}/${n} (${p}%) – التقدير: ${grade(p)}\nالتلميحات: ${hints} – الزمن: ${el}\n` +
+    CH.map((t, i) => { const g = S.items.filter(x => x.q.c === i + 1); if (!g.length) return ''; const cc = g.filter(x => right(x)).length; return `الفصل ${i + 1} ${t}: ${cc}/${g.length} (${Math.round(cc / g.length * 100)}%)`; }).filter(Boolean).join('\n');
+  $('rw').classList.toggle('hide', c === n);
+  show('res');
+};
+$('cp').onclick = async () => { try { await navigator.clipboard.writeText(lastText); $('cp').textContent = 'تم النسخ'; } catch (e) { $('cp').textContent = 'تعذّر النسخ'; } setTimeout(() => $('cp').textContent = 'نسخ النتيجة', 1800); };
+$('nw').onclick = () => { S = null; renderChips(); show('login'); };
+$('rw').onclick = () => start(shuffle(S.items.filter(x => x.pick !== x.q.a).map(x => x.q)));
+}
+</script>
+</body>
+</html>
